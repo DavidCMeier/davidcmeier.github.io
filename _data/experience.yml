@@ -1,6 +1,11 @@
 - company: Plain Concepts
+  position: Engineering Manager
+  duration: 2023 &mdash; Actualidad
+  summary: Gestión de personas y equipos de desarrollo.
+
+- company: Plain Concepts
   position: Software Developer
-  duration: Julio, 2021 &mdash; Actualidad
+  duration: Julio, 2021 &mdash; 2023
   summary: Desarrollo especializado en frontend y gestión de proyectos. He dado formaciones de Angular.
   items:
     - "Frontend: Angular 11 en adelante, webcomponentes, canvas, reproductor de vídeo web para visualizar h264, Typescript, consumo de APIs internas y externas, HTML, CSS3, SCSS"
