@@ -22,8 +22,8 @@ layout: default
     <div class="hero-copy">
       <p class="kicker mono rise" style="--d:0">LP · {{ site.time | date: '%Y' }} · Estéreo</p>
       <h1 id="nombre" class="rise" style="--d:1">David <em>Calvo</em> Meier</h1>
-      <p class="roles rise" style="--d:2">Desarrollador <i>·</i> Bajista <i>·</i> Director de escena</p>
-      <p class="lead rise" style="--d:3">Programo apps para iPhone, iPad y Mac, y toco el bajo. A veces las dos cosas a la vez: así nacieron Setlink y Moodal.</p>
+      <p class="roles rise" style="--d:2">Desarrollador <i>·</i> Músico <i>·</i> Director de escena</p>
+      <p class="lead rise" style="--d:3">Programo apps para iPhone, iPad y Mac, y hago música. A veces las dos cosas a la vez: así nacieron Setlink y Moodal.</p>
 
       <ol class="sides rise" style="--d:4">
         <li><a href="#cara-a"><span class="mono">Cara A</span><b>Apps</b><span class="dur mono">{{ apps.main | size }} pistas</span></a></li>
@@ -102,13 +102,13 @@ layout: default
       {%- for app in apps.main %}
       {%- unless app.featured %}
       <article class="app-card reveal" style="--accent: {{ app.accent }}" aria-labelledby="app-{{ app.id }}">
-        <span class="glyph" aria-hidden="true">{{ app.glyph }}</span>
+        {% if app.glyph %}<span class="glyph" aria-hidden="true">{{ app.glyph }}</span>{% endif %}
         <p class="track mono"><span>{{ app.track }}</span> {{ app.platforms }}</p>
-        <h3 id="app-{{ app.id }}">{{ app.name }}</h3>
+        <h3 id="app-{{ app.id }}">{% if app.icon %}<img class="card-icon" src="{{ app.icon }}" width="44" height="44" alt="">{% endif %}{{ app.name }}</h3>
         <p class="tagline">{{ app.tagline }}</p>
         <p>{{ app.summary }}</p>
         <div class="card-foot">
-          {% if app.status == 'soon' %}<span class="badge mono">Próximamente</span>{% elsif app.store %}<a class="badge mono" href="{{ app.store }}">App Store</a>{% endif %}
+          {% if app.status == 'soon' %}<span class="badge mono">Próximamente</span>{% elsif app.store %}<a class="badge badge-live mono" href="{{ app.store }}">En la App Store ↗</a>{% endif %}
           <a class="more" href="{{ app.page }}">Más sobre {{ app.name }} <span aria-hidden="true">→</span></a>
         </div>
       </article>
@@ -208,7 +208,7 @@ layout: default
       <div>
         <p class="mono kicker">Notas del disco</p>
         <h2 id="titulo-c">Créditos</h2>
-        <p class="side-sub">Antes de programar estudié Dirección Escénica y dirigí teatro. Desde 2017 hago software: sobre todo frontend, y ahora apps.</p>
+        <p class="side-sub">Antes de programar estudié Dirección Escénica y dirigí teatro. Desde 2017 hago software, sobre todo frontend, y hoy soy Engineering Manager en Plain Concepts. Por mi cuenta, hago apps.</p>
       </div>
     </header>
 

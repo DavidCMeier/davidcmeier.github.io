@@ -252,6 +252,9 @@ a:hover { color: var(--red-ink); }
 .app-card > p:not(.track):not(.tagline) { color: var(--ink-2); }
 .card-foot { margin-top: auto; padding-top: 24px; display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
 .badge { border: 1px dashed var(--accent); color: var(--ink); padding: 6px 10px 5px; border-radius: 999px; text-decoration: none; font-size: .68rem; }
+.badge-live { background: var(--accent); border: 0; color: #fff; }
+.badge-live:hover { color: #fff; filter: brightness(1.1); }
+.card-icon { display: inline-block; width: 44px; height: 44px; border-radius: 11px; vertical-align: -6px; margin-right: 12px; box-shadow: 0 6px 14px -6px #0006; }
 .more { font-weight: 600; text-decoration: none; }
 .more span { display: inline-block; transition: transform .3s var(--ease); }
 .more:hover span { transform: translateX(4px); }

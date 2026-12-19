@@ -27,8 +27,21 @@ main:
       - Modo directo a pantalla completa, con pedal
       - Transporta, importa ChordPro y PDF, anota con Apple Pencil
 
-  - id: moodal
+  - id: mandu
     track: A2
+    name: Mandu
+    tagline: Tu iPhone, el mando de tu tele
+    summary: Controla una Smart TV Samsung por Wi‑Fi. Cruceta, volumen, búsqueda por voz, encendido y widget en la pantalla de inicio, sin aparatos extra.
+    platforms: iPhone
+    year: 2026
+    status: live
+    accent: "#2f7cf6"
+    page: /mandu/
+    icon: /mandu/img/icon.png
+    store: https://apps.apple.com/app/id6818871608
+
+  - id: moodal
+    track: A3
     name: Moodal
     tagline: Compón desde lo que sientes
     summary: Dale a cada parte de tu canción un sentimiento y Moodal propone la armonía, cómo tocar cada acorde y las escalas para la melodía. Canta encima y lo pasa a notas.
@@ -38,18 +51,6 @@ main:
     accent: "#c4472a"
     glyph: "♪"
     page: /moodal/
-
-  - id: mandu
-    track: A3
-    name: Mandu
-    tagline: Tu iPhone, el mando de tu tele
-    summary: Controla una Smart TV Samsung por Wi‑Fi. Cruceta, volumen, apps, búsqueda por voz y encendido, sin aparatos extra.
-    platforms: iPhone
-    year: 2026
-    status: soon
-    accent: "#2f7cf6"
-    glyph: "▶"
-    page: /mandu/
 
 # Pistas extra: proyectos anteriores, más pequeños.
 bonus:

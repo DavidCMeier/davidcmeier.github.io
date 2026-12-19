@@ -2,7 +2,7 @@
 # Lo que lleve tbd: true sale en la web marcado como "por completar".
 
 intro: >-
-  Toco el bajo. Rock, pop, jazz o big band: me apunto a lo que suene bien.
+  Toco el bajo y la guitarra. Rock, pop, jazz o big band: me apunto a lo que suene bien.
   De los ensayos y los directos salieron Setlink y Moodal.
 
 photo:
@@ -33,7 +33,7 @@ projects:
       - label: Instagram
         url: https://www.instagram.com/el_legado_band
   - name: Demure
-    role: Bajo
+    role: Guitarra
     years: 2025
     note: Grupo de rock con canción propia. «Around The Now» salió en octubre de 2025.
     links:
