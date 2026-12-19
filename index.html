@@ -164,7 +164,7 @@ layout: default
           {% endif %}
 
           {% if music.listen.size > 0 %}
-          <h3 class="mono label">Escúchame</h3>
+          <h3 class="mono label">{{ music.listen_title | default: "Escucha" }}</h3>
           <div class="listen">
             {% for l in music.listen %}
               {% if l.embed %}

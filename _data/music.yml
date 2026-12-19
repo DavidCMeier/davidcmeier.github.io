@@ -34,8 +34,13 @@ projects:
         url: https://www.instagram.com/el_legado_band
   - name: Demure
     role: Bajo
-    note: Grupo con canción propia ya publicada.
-    tbd: true # TODO(David): título de la canción, año y enlace (Spotify, YouTube…)
+    years: 2025
+    note: Grupo de rock con canción propia. «Around The Now» salió en octubre de 2025.
+    links:
+      - label: Spotify
+        url: https://open.spotify.com/intl-es/artist/02cGpOXB24NEFhiseUx0BW
+      - label: Apple Music
+        url: https://music.apple.com/es/artist/demure/1842009000
   - name: Ada's Trio Jazz Band
     role: Bajo
     note: Trío de jazz.
@@ -45,8 +50,12 @@ projects:
 
 # Dónde escucharte. type: spotify | youtube | bandcamp | soundcloud | link
 # Con "embed" (la URL de inserción) se muestra el reproductor en la página.
-listen: []
-#  - type: spotify
-#    label: Demure en Spotify
-#    url: https://open.spotify.com/track/...
-#    embed: https://open.spotify.com/embed/track/...
+listen_title: Escucha · Demure, «Around The Now»
+listen:
+  - type: spotify
+    label: «Around The Now» en Spotify
+    url: https://open.spotify.com/track/5Vz4JAsSDcncLT5PQW4OHM
+    embed: https://open.spotify.com/embed/track/5Vz4JAsSDcncLT5PQW4OHM?utm_source=generator&theme=0
+  - type: link
+    label: En Apple Music
+    url: https://music.apple.com/es/album/around-the-now/1842464580?i=1842464582
