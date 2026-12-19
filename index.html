@@ -22,8 +22,8 @@ layout: default
     <div class="hero-copy">
       <p class="kicker mono rise" style="--d:0">LP · {{ site.time | date: '%Y' }} · Estéreo</p>
       <h1 id="nombre" class="rise" style="--d:1">David <em>Calvo</em> Meier</h1>
-      <p class="roles rise" style="--d:2">Desarrollador <i>·</i> Músico <i>·</i> Director de escena</p>
-      <p class="lead rise" style="--d:3">Programo apps para iPhone, iPad y Mac, y hago música. A veces las dos cosas a la vez: así nacieron Setlink y Moodal.</p>
+      <p class="roles rise" style="--d:2">Desarrollador <i>·</i> Bajista <i>·</i> Director de escena</p>
+      <p class="lead rise" style="--d:3">Programo apps para iPhone, iPad y Mac, y toco el bajo. A veces las dos cosas a la vez: así nacieron Setlink y Moodal.</p>
 
       <ol class="sides rise" style="--d:4">
         <li><a href="#cara-a"><span class="mono">Cara A</span><b>Apps</b><span class="dur mono">{{ apps.main | size }} pistas</span></a></li>
@@ -147,7 +147,15 @@ layout: default
       </header>
 
       <div class="music-grid">
-        <div class="reveal">
+        <div class="music-side reveal">
+          {% if music.photo %}
+          <figure class="stage-photo">
+            <img src="{{ music.photo.src }}" srcset="{{ music.photo.src }} 560w, {{ music.photo.src_large }} 1000w" sizes="(max-width: 960px) 90vw, 480px" width="{{ music.photo.width }}" height="{{ music.photo.height }}" loading="lazy" alt="{{ music.photo.alt }}">
+            <div class="eq" aria-hidden="true">{% for i in (1..28) %}<i style="--i:{{ i }}"></i>{% endfor %}</div>
+            {% if music.photo.caption %}<figcaption class="mono">{{ music.photo.caption }}</figcaption>{% endif %}
+          </figure>
+          {% endif %}
+
           {% if music.instruments.size > 0 %}
           <h3 class="mono label">Lo que toco</h3>
           <ul class="chips">
@@ -155,10 +163,8 @@ layout: default
           </ul>
           {% endif %}
 
-          <div class="eq" aria-hidden="true">{% for i in (1..24) %}<i style="--i:{{ i }}"></i>{% endfor %}</div>
-
-          <h3 class="mono label">Escúchame</h3>
           {% if music.listen.size > 0 %}
+          <h3 class="mono label">Escúchame</h3>
           <div class="listen">
             {% for l in music.listen %}
               {% if l.embed %}
@@ -169,8 +175,6 @@ layout: default
               {% for l in music.listen %}<a class="btn btn-line" href="{{ l.url }}">{{ l.label }} <span aria-hidden="true">↗</span></a>{% endfor %}
             </p>
           </div>
-          {% else %}
-          <p class="tbd-note">Pronto, enlaces para escuchar.</p>
           {% endif %}
         </div>
 
@@ -182,6 +186,7 @@ layout: default
               <h3>{% if p.link %}<a href="{{ p.link }}">{{ p.name }}</a>{% else %}{{ p.name }}{% endif %}</h3>
               <p class="mono meta">{{ p.role }}{% if p.years %} · {{ p.years }}{% endif %}</p>
               {% if p.note %}<p>{{ p.note }}</p>{% endif %}
+              {% if p.links %}<p class="track-links">{% for l in p.links %}<a href="{{ l.url }}">{{ l.label }} <span aria-hidden="true">↗</span></a>{% endfor %}</p>{% endif %}
             </div>
           </li>
           {% endfor %}
@@ -189,7 +194,7 @@ layout: default
             <span class="mono num">B→A</span>
             <div>
               <h3>De la Cara B a la Cara A</h3>
-              <p>Hacer música me ha llevado a hacer herramientas para la música: <a href="/setlink/">Setlink</a> y <a href="/moodal/">Moodal</a> están en la Cara A.</p>
+              <p>Tocar en varios grupos me ha llevado a hacer herramientas para músicos: <a href="/setlink/">Setlink</a> y <a href="/moodal/">Moodal</a> están en la Cara A.</p>
             </div>
           </li>
         </ol>

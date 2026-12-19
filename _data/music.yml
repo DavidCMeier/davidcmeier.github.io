@@ -1,36 +1,52 @@
 # Cara B · Música.
-# TODO(David): todo lo marcado con tbd: true es un hueco de ejemplo. Rellénalo
-# con lo tuyo y quita "tbd: true"; lo que siga con tbd sale como "por completar".
+# Lo que lleve tbd: true sale en la web marcado como "por completar".
 
 intro: >-
-  La otra mitad de lo que hago. Setlink y Moodal salieron de aquí:
-  son las herramientas que quería tener a mano para tocar y componer.
+  Toco el bajo. Rock, pop, jazz o big band: me apunto a lo que suene bien.
+  De los ensayos y los directos salieron Setlink y Moodal.
 
-# Instrumentos, estilos o lo que quieras destacar como etiquetas.
+photo:
+  src: /images/david-bajo-560.webp
+  src_large: /images/david-bajo-1000.webp
+  width: 560
+  height: 747
+  alt: David tocando un bajo eléctrico en un local de ensayo, con camisa de palmeras
+  caption: Al bajo
+
+# Etiquetas: instrumentos y estilos.
 instruments:
-  - name: Instrumento principal
-    tbd: true
-  - name: Segundo instrumento
-    tbd: true
-  - name: Composición
+  - name: Bajo eléctrico
+  - name: Guitarra
+  - name: Pop-rock
+  - name: Jazz
+  - name: Big band
 
-# Grupos, discos, proyectos o directos. Se pintan como una lista de pistas.
+# Grupos y proyectos. Se pintan como una lista de pistas.
 projects:
-  - name: Nombre del grupo o proyecto
-    role: Tu papel
-    years: Años
-    note: Una o dos frases sobre el proyecto, qué tocáis y dónde.
-    tbd: true
-  - name: Un disco, una canción o un directo
-    role: Composición · Grabación
-    years: Año
-    note: Lo que quieras destacar, con enlace a donde escucharlo.
-    tbd: true
+  - name: El Legado
+    role: Bajo
+    years: 2026 — hoy
+    note: Banda de versiones de pop-rock español de los 80, 90 y 2000, llevadas a un terreno muy rockero. Cerca de 50 conciertos en su primer año por Almería y Granada.
+    links:
+      - label: Web
+        url: https://ellegadoband.com
+      - label: Instagram
+        url: https://www.instagram.com/el_legado_band
+  - name: Demure
+    role: Bajo
+    note: Grupo con canción propia ya publicada.
+    tbd: true # TODO(David): título de la canción, año y enlace (Spotify, YouTube…)
+  - name: Ada's Trio Jazz Band
+    role: Bajo
+    note: Trío de jazz.
+  - name: Big Band MA de Fines
+    role: Bajo
+    note: Big band de Fines, en Almería.
 
 # Dónde escucharte. type: spotify | youtube | bandcamp | soundcloud | link
 # Con "embed" (la URL de inserción) se muestra el reproductor en la página.
 listen: []
 #  - type: spotify
-#    label: Spotify
-#    url: https://open.spotify.com/artist/...
-#    embed: https://open.spotify.com/embed/artist/...
+#    label: Demure en Spotify
+#    url: https://open.spotify.com/track/...
+#    embed: https://open.spotify.com/embed/track/...
