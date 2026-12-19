@@ -1,24 +1,24 @@
-# Site settings
-title: "David Calvo Meier"
-description: "Programador y Director"
+# Ajustes del sitio
+title: "David Calvo Meier · Apps y música"
+description: "Desarrollador de apps para iPhone, iPad y Mac, y músico. Setlink, Moodal, Mandu y lo que suena en la Cara B."
+url: "https://davidcalvomeier.dev"
+lang: es
 
-# Resume settings
-resume_name: David Calvo Meier
-resume_title: Desarrollador web
-resume_header_intro: "Programador reconvertido desde el mundo del teatro. Aficionado a la tecnología desde mi primer 386."
-resume_social:
-  github: https://github.com/davidcmeier
-  twitter: http://twitter.com/davidcmeier
-  linkedin: https://www.linkedin.com/in/davidcmeier
+author:
+  name: David Calvo Meier
+  social:
+    github: https://github.com/davidcmeier
+    linkedin: https://www.linkedin.com/in/davidcmeier
+    twitter: https://twitter.com/davidcmeier
 
-# Build settings
+# Build
 markdown: kramdown
-sass:
-  sass_dir: _sass
-  style: compressed
 
 exclude:
   - docker-compose.yml
+  - Gemfile
   - Gemfile.lock
   - LICENSE
   - README.md
+  - .docker
+  - .travis.yml

@@ -1,0 +1,63 @@
+# Cara A · Apps. El orden aquí es el orden de la web.
+# status: live | soon
+# featured: true pinta la tarjeta grande con capturas (pon solo una).
+
+main:
+  - id: setlink
+    track: A1
+    name: Setlink
+    tagline: Acordes y setlists para toda la banda
+    summary: El líder pasa de canción y a todos los músicos les cambia a la vez, cada uno con su tono, su cejilla y su tamaño de letra. Sin internet ni cuentas.
+    platforms: iPhone · iPad
+    year: 2026
+    status: live
+    featured: true
+    accent: "#f5782e"
+    ink: "#21120a"
+    icon: /setlink/img/icon.png
+    page: /setlink/
+    store: https://apps.apple.com/app/id6818283113
+    shots:
+      - src: /setlink/img/song-es.webp
+        alt: Una canción en Setlink con los acordes encima de la letra
+      - src: /setlink/img/band-es.webp
+        alt: Pantalla de la banda en Setlink con tres músicos conectados
+    points:
+      - Sincroniza la banda por Wi‑Fi o Bluetooth
+      - Modo directo a pantalla completa, con pedal
+      - Transporta, importa ChordPro y PDF, anota con Apple Pencil
+
+  - id: moodal
+    track: A2
+    name: Moodal
+    tagline: Compón desde lo que sientes
+    summary: Dale a cada parte de tu canción un sentimiento y Moodal propone la armonía, cómo tocar cada acorde y las escalas para la melodía. Canta encima y lo pasa a notas.
+    platforms: iPhone · iPad · Mac
+    year: 2026
+    status: soon
+    accent: "#c4472a"
+    glyph: "♪"
+    page: /moodal/
+
+  - id: mandu
+    track: A3
+    name: Mandu
+    tagline: Tu iPhone, el mando de tu tele
+    summary: Controla una Smart TV Samsung por Wi‑Fi. Cruceta, volumen, apps, búsqueda por voz y encendido, sin aparatos extra.
+    platforms: iPhone
+    year: 2026
+    status: soon
+    accent: "#2f7cf6"
+    glyph: "▶"
+    page: /mandu/
+
+# Pistas extra: proyectos anteriores, más pequeños.
+bonus:
+  - name: Pink Film
+    year: 2019
+    note: 1.º puesto en el Hackathon PEUM. App para que directores de cine compartan espacios de rodaje. Con Miguel Manzano y Miguel Abellán.
+    link: https://github.com/lgdvue
+    link_label: Equipo LGdVue
+  - name: Proyecto final DAW
+    year: 2018
+    note: Proyecto final del ciclo de Desarrollo de Aplicaciones Web, con la máxima nota. Localiza puntos de recarga para coches eléctricos a lo largo de un trayecto.

@@ -1,0 +1,61 @@
+# Cara B · Música.
+# Lo que lleve tbd: true sale en la web marcado como "por completar".
+
+intro: >-
+  Toco el bajo. Rock, pop, jazz o big band: me apunto a lo que suene bien.
+  De los ensayos y los directos salieron Setlink y Moodal.
+
+photo:
+  src: /images/david-bajo-560.webp
+  src_large: /images/david-bajo-1000.webp
+  width: 560
+  height: 747
+  alt: David tocando un bajo eléctrico en un local de ensayo, con camisa de palmeras
+  caption: Al bajo
+
+# Etiquetas: instrumentos y estilos.
+instruments:
+  - name: Bajo eléctrico
+  - name: Guitarra
+  - name: Pop-rock
+  - name: Jazz
+  - name: Big band
+
+# Grupos y proyectos. Se pintan como una lista de pistas.
+projects:
+  - name: El Legado
+    role: Bajo
+    years: 2026 — hoy
+    note: Banda de versiones de pop-rock español de los 80, 90 y 2000, llevadas a un terreno muy rockero. Cerca de 50 conciertos en su primer año por Almería y Granada.
+    links:
+      - label: Web
+        url: https://ellegadoband.com
+      - label: Instagram
+        url: https://www.instagram.com/el_legado_band
+  - name: Demure
+    role: Bajo
+    years: 2025
+    note: Grupo de rock con canción propia. «Around The Now» salió en octubre de 2025.
+    links:
+      - label: Spotify
+        url: https://open.spotify.com/intl-es/artist/02cGpOXB24NEFhiseUx0BW
+      - label: Apple Music
+        url: https://music.apple.com/es/artist/demure/1842009000
+  - name: Ada's Trio Jazz Band
+    role: Bajo
+    note: Trío de jazz.
+  - name: Big Band MA de Fines
+    role: Bajo
+    note: Big band de Fines, en Almería.
+
+# Dónde escucharte. type: spotify | youtube | bandcamp | soundcloud | link
+# Con "embed" (la URL de inserción) se muestra el reproductor en la página.
+listen_title: Escucha · Demure, «Around The Now»
+listen:
+  - type: spotify
+    label: «Around The Now» en Spotify
+    url: https://open.spotify.com/track/5Vz4JAsSDcncLT5PQW4OHM
+    embed: https://open.spotify.com/embed/track/5Vz4JAsSDcncLT5PQW4OHM?utm_source=generator&theme=0
+  - type: link
+    label: En Apple Music
+    url: https://music.apple.com/es/album/around-the-now/1842464580?i=1842464582
