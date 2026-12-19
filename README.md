@@ -1,17 +1,27 @@
-# davidcmeier.github.io
+# davidcalvomeier.dev
 
-> A simple Jekyll + GitHub Pages
+Web personal de David Calvo Meier, montada con Jekyll y servida por GitHub Pages.
 
-[![Build Status](https://travis-ci.org/davidcmeier/davidcmeier.github.io.svg?branch=master)](https://travis-ci.org/davidcmeier/davidcmeier.github.io)
+La portada es un disco: **Cara A** (apps), **Cara B** (música) y **Créditos** (CV).
 
-Donwload using git
+## Dónde se edita cada cosa
+
+| Qué | Archivo |
+| --- | --- |
+| Apps (Setlink, Moodal, Mandu y pistas extra) | `_data/apps.yml` |
+| Música: instrumentos, proyectos y reproductores | `_data/music.yml` |
+| Experiencia, formación, reconocimientos | `_data/experience.yml`, `_data/education.yml`, `_data/awards.yml`, `_data/projects.yml` |
+| Textos de la portada y estructura | `index.html` |
+| Estilos y animaciones | `assets/site.css` |
+
+En `_data/music.yml`, lo marcado con `tbd: true` sale en la web como "por completar".
+
+Las páginas de cada app (`/setlink/`, `/moodal/`, `/mandu/`) son HTML independiente y no usan el layout.
+
+## Probarlo en local
 
 ```sh
-$ git clone git@github.com:davidcmeier/davidcmeier.github.io.git
+docker-compose up
 ```
 
-Run `jekyll` theme on http://localhost:4000
-
-```sh
-$ docker-compose up
-```
+y abre http://localhost:4000.

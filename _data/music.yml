@@ -1,0 +1,36 @@
+# Cara B · Música.
+# TODO(David): todo lo marcado con tbd: true es un hueco de ejemplo. Rellénalo
+# con lo tuyo y quita "tbd: true"; lo que siga con tbd sale como "por completar".
+
+intro: >-
+  La otra mitad de lo que hago. Setlink y Moodal salieron de aquí:
+  son las herramientas que quería tener a mano para tocar y componer.
+
+# Instrumentos, estilos o lo que quieras destacar como etiquetas.
+instruments:
+  - name: Instrumento principal
+    tbd: true
+  - name: Segundo instrumento
+    tbd: true
+  - name: Composición
+
+# Grupos, discos, proyectos o directos. Se pintan como una lista de pistas.
+projects:
+  - name: Nombre del grupo o proyecto
+    role: Tu papel
+    years: Años
+    note: Una o dos frases sobre el proyecto, qué tocáis y dónde.
+    tbd: true
+  - name: Un disco, una canción o un directo
+    role: Composición · Grabación
+    years: Año
+    note: Lo que quieras destacar, con enlace a donde escucharlo.
+    tbd: true
+
+# Dónde escucharte. type: spotify | youtube | bandcamp | soundcloud | link
+# Con "embed" (la URL de inserción) se muestra el reproductor en la página.
+listen: []
+#  - type: spotify
+#    label: Spotify
+#    url: https://open.spotify.com/artist/...
+#    embed: https://open.spotify.com/embed/artist/...
