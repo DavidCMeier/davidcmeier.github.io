@@ -49,7 +49,7 @@ main:
     year: 2026
     status: soon
     accent: "#c4472a"
-    glyph: "♪"
+    icon: /moodal/img/icon.png
     page: /moodal/
 
 # Pistas extra: proyectos anteriores, más pequeños.

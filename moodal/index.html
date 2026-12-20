@@ -4,56 +4,103 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Moodal · Compón desde lo que sientes</title>
-  <meta name="description" content="Moodal propone la armonía de tu canción a partir de cómo quieres que suene cada parte. Para iPhone, iPad y Mac.">
-  <link rel="stylesheet" href="/moodal/style.css">
+  <meta name="description" content="Di cómo quieres que suene cada parte de tu canción y Moodal te propone los acordes, te enseña a tocarlos y pasa tu melodía a notas. Para iPhone, iPad y Mac.">
+  <meta name="theme-color" content="#e989a6">
+  <link rel="canonical" href="https://davidcalvomeier.dev/moodal/">
+  <link rel="alternate" hreflang="es" href="https://davidcalvomeier.dev/moodal/">
+  <link rel="alternate" hreflang="en" href="https://davidcalvomeier.dev/moodal/en/">
+  <link rel="alternate" hreflang="x-default" href="https://davidcalvomeier.dev/moodal/en/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Moodal · Compón desde lo que sientes">
+  <meta property="og:description" content="Di cómo quieres que suene cada parte de tu canción y Moodal te propone los acordes, te enseña a tocarlos y pasa tu melodía a notas. Para iPhone, iPad y Mac.">
+  <meta property="og:url" content="https://davidcalvomeier.dev/moodal/">
+  <meta property="og:image" content="https://davidcalvomeier.dev/moodal/img/og-es.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/moodal/img/icon.png">
+  <link rel="apple-touch-icon" href="/moodal/img/apple-touch-icon.png">
+  <link rel="stylesheet" href="/moodal/landing.css">
 </head>
 <body>
-  <header class="site">
-    <div class="wrap">
-      <a class="brand" href="/moodal/"><span class="logo">♪</span>Moodal</a>
-      <nav>
-        <a href="/moodal/support/">Soporte</a>
-        <a href="/moodal/privacy/">Privacidad</a>
-      </nav>
+<header class="band hero">
+  <div class="in">
+    <nav>
+      <a class="brand" href="/moodal/"><img src="/moodal/img/icon.png" alt="" width="36" height="36">Moodal</a>
+      <a class="opt" href="#como">Cómo funciona</a><a class="opt" href="#grabar">Grabar</a><a class="opt" href="#precio">Precio</a><a href="/moodal/support/">Soporte</a>
+      <a href="/moodal/en/" hreflang="en" lang="en">English</a>
+    </nav>
+    <div class="say">
+      <h1>Compón desde lo que sientes</h1>
+      <p class="lead">Di cómo quieres que suene cada parte de tu canción. Moodal te propone los acordes, te enseña a tocarlos y te explica por qué funcionan. La última palabra es tuya.</p>
+      <span class="get">Próximamente en la App Store</span>
+      <p class="note">Para iPhone, iPad y Mac con iOS 26, iPadOS 26, macOS 26 o posterior · Un único pago, sin suscripción</p>
     </div>
-  </header>
-
-  <main class="wrap">
-    <section class="hero">
-      <h1>Compón desde lo que sientes.</h1>
-      <p>Crea la estructura de tu canción, dale a cada parte su sentimiento y Moodal propone los acordes, los enlaces entre secciones y las escalas para la melodía. La música sigue siendo tuya.</p>
-      <span class="badge">Próximamente en la App Store</span>
-    </section>
-
-    <section class="grid" aria-label="Funciones">
-      <div class="card">
-        <h3>Armonía con intención</h3>
-        <p>Tonalidad, progresiones y enlaces que salen del sentimiento de cada sección, con la explicación de cada decisión.</p>
+    <div class="stage" role="group" aria-label="Demostración: mueve el punto del mapa de ánimo y Moodal propone otros acordes" data-t="{&quot;play&quot;: &quot;Escuchar&quot;, &quot;stop&quot;: &quot;Detener&quot;, &quot;mood&quot;: [&quot;Muy triste&quot;, &quot;Triste&quot;, &quot;Ambiguo&quot;, &quot;Alegre&quot;, &quot;Muy alegre&quot;], &quot;power&quot;: [&quot;Muy calmada&quot;, &quot;Calmada&quot;, &quot;Media&quot;, &quot;Intensa&quot;, &quot;Muy intensa&quot;]}">
+      <figure class="dev feel"><figcaption><b>Tú</b>Pruébalo: mueve el punto</figcaption><div class="frame"><div class="scr">
+        <p class="eyebrow">Verso</p>
+        <h3>¿Cómo quieres que suene?</h3>
+        <div class="pad"><canvas width="48" height="36" aria-hidden="true"></canvas><span aria-hidden="true">Rabia · miedo</span><span aria-hidden="true">Euforia · alegría</span><span aria-hidden="true">Tristeza · melancolía</span><span aria-hidden="true">Serenidad · ternura</span><div class="dot"></div><input class="vh" type="range" min="-1" max="1" step="0.25" aria-label="Ánimo"><input class="vh" type="range" min="0" max="1" step="0.25" aria-label="Intensidad"></div>
+        <p class="words"></p>
+      </div></div></figure>
+      <figure class="dev idea"><figcaption><b>Moodal</b>Te propone los acordes</figcaption><div class="frame"><div class="scr">
+        <div class="top"><div><p class="eyebrow key"></p><strong class="name"></strong></div><button type="button" class="play">Escuchar</button></div>
+        <ol class="chords"></ol>
+        <p class="eyebrow">Cómo se tocan</p>
+        <div class="shapes"></div>
+        <p class="why"></p>
+      </div></div></figure>
+    </div>
+    <p class="vh" id="now" role="status"></p>
+  </div>
+</header>
+<main>
+  <section class="band" id="como">
+    <div class="in split">
+      <div>
+        <h2>Tú pones el sentimiento; Moodal, los acordes</h2>
+        <p class="lead">Moodal no escribe la canción por ti. Te da material con el que trabajar, te cuenta por qué encaja y tú eliges.</p>
+        <ol class="steps"><li><h3>Monta la estructura</h3><p>Parte de una plantilla o añade las partes una a una: intro, verso, estribillo, puente…</p></li><li><h3>Dale a cada parte su sentimiento</h3><p>Elige emociones, mueve el punto en el mapa de ánimo o descríbelo con tus palabras.</p></li><li><h3>Quédate con lo que te suene bien</h3><p>Moodal propone la tonalidad y los acordes de cada parte. Si no te convencen, pide otras tres ideas.</p></li></ol>
       </div>
-      <div class="card">
-        <h3>Cómo se toca</h3>
-        <p>Diagramas de cada acorde para guitarra, ukelele o piano, y la escala para la melodía sobre cada acorde.</p>
+      <div class="phone"><img src="/moodal/img/song-es.webp" width="700" height="1521" loading="lazy" alt="Una canción en Moodal, con su estructura por partes y los acordes del estribillo"></div>
+    </div>
+  </section>
+  <section class="band dark" id="grabar">
+    <div class="in">
+      <div class="head"><h2>Grábate sobre los acordes y saca la melodía</h2><ul><li>Graba cada parte oyendo sus acordes, con metrónomo y cuenta de entrada.</li><li>Canta, silba o toca: Moodal pasa tu melodía a notas en el propio dispositivo.</li><li>Corrígela nota a nota. Los colores te dicen cuáles encajan con cada acorde.</li><li>¿Solo tienes unos acordes sueltos? Tócalos y Moodal te dice cuáles son y en qué tonalidad están.</li></ul></div>
+      <div class="trio"><figure><div class="phone"><img src="/moodal/img/record-es.webp" width="700" height="1521" loading="lazy" alt="Pantalla para grabar sobre el verso, con sus acordes, el tempo y el metrónomo"></div><figcaption>Grabar sobre el verso</figcaption></figure><figure><div class="phone"><img src="/moodal/img/melody-es.webp" width="700" height="1521" loading="lazy" alt="Editor de melodía de Moodal: las notas sobre los acordes, con la guía de la escala en colores"></div><figcaption>Tu melodía, en notas</figcaption></figure><figure><div class="phone"><img src="/moodal/img/tuner-es.webp" width="700" height="1521" loading="lazy" alt="Afinador de Moodal, con un la afinado"></div><figcaption>Afinador</figcaption></figure></div>
+    </div>
+  </section>
+  <section class="band" id="acordes">
+    <div class="in book">
+      <div class="pair"><div class="phone"><img src="/moodal/img/section-es.webp" width="700" height="1521" loading="lazy" alt="El verso de una canción, con sus cuatro acordes, más ideas y cómo se tocan"></div><div class="phone"><img src="/moodal/img/chord-es.webp" width="700" height="1521" loading="lazy" alt="Un acorde de la menor en Moodal: sus notas, su función y cómo se toca en la guitarra"></div></div>
+      <div>
+        <h2>Cada acorde, explicado y en tus dedos</h2>
+        <div class="feat"><div><h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h14M5 4v16M9.7 4v16M14.3 4v16M19 4v16M5 9.5h14M5 15h14"/></svg>Cómo se toca</h3><p>Diagramas para guitarra, ukelele o piano. En guitarra y ukelele, con varias posturas y también con cejilla.</p></div><div><h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19h3.5v-4H11v-4h3.5V7H20"/></svg>Qué notas usar</h3><p>La escala para la melodía sobre cada acorde, y qué notas evitar en tiempo fuerte.</p></div><div><h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M9.8 9.6a2.3 2.3 0 1 1 3.3 2.1c-.8.4-1.1.9-1.1 1.7M12 16.4v.1"/></svg>Por qué funciona</h3><p>Qué papel tiene cada acorde, y por cuáles puedes cambiarlo.</p></div><div><h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V4M8 7.5 12 4l4 3.5M5 13v6h14v-6"/></svg>Llévate la canción</h3><p>Exporta el cifrado en ChordPro, o un MIDI con acordes, bajo y melodía para seguir en tu programa de música.</p></div></div>
       </div>
-      <div class="card">
-        <h3>Grábate y pasa a notas</h3>
-        <p>Graba sobre cada parte con metrónomo. Canta, silba o toca y Moodal pasa tu melodía a notas en el dispositivo.</p>
-      </div>
-      <div class="card">
-        <h3>Afinador y exportación</h3>
-        <p>Afinador para guitarra, ukelele y bajo. Exporta el cifrado ChordPro y un MIDI con acordes, bajo y melodía.</p>
-      </div>
-    </section>
-
-    <p class="lang">Para iPhone, iPad y Mac con iOS 26, iPadOS 26 o macOS 26. En español.</p>
-
-    <section id="en" class="card" style="margin: 24px 0 40px;">
-      <h3>English</h3>
-      <p>Moodal is a songwriting assistant (Spanish interface) for iPhone, iPad and Mac: choose how each section of your song should feel and it proposes the harmony, shows how to play every chord, records you over each part and turns your melody into notes, all on the device. <a href="/moodal/support/#en">Support</a> · <a href="/moodal/privacy/#en">Privacy policy</a></p>
-    </section>
-  </main>
-
-  <footer class="site">
-    <div class="wrap">© 2026 David Calvo Meier · <a href="mailto:moodal@dcmeier.dev">moodal@dcmeier.dev</a></div>
-  </footer>
+    </div>
+  </section>
+  <section class="band tinted" id="dispositivos">
+    <div class="in">
+      <h2>En el iPhone, en el iPad y en el Mac</h2>
+      <p class="lead" style="margin-top:16px">Una sola compra vale para los tres, y cada dispositivo guarda sus propias canciones. En el iPad y el Mac tienes además menús y atajos de teclado.</p>
+      <div class="desk"><div class="mac"><img src="/moodal/img/mac-es.webp" width="1680" height="1050" loading="lazy" alt="Moodal en un Mac, con la canción entera"></div><div class="pad-frame"><img src="/moodal/img/ipad-es.webp" width="1200" height="900" loading="lazy" alt="Moodal en un iPad, con el verso de la canción"></div></div>
+    </div>
+  </section>
+  <section class="band" id="precio">
+    <div class="in">
+      <h2>Se paga una vez y ya está</h2>
+      <p class="lead" style="margin-top:16px">Sin suscripción y sin compras dentro de la app.</p>
+      <div class="plans"><div class="plan pro"><h3>Lo que te llevas</h3><p>Un único pago, para siempre</p><ul><li>La app entera en iPhone, iPad y Mac</li><li>Todas las canciones que quieras</li><li>Grabación, transcripción de la melodía y afinador</li><li>Exportar en ChordPro y MIDI</li></ul></div><div class="plan"><h3>Lo que no vas a encontrar</h3><p>Ni siquiera escondido en los ajustes</p><ul><li>Suscripciones</li><li>Anuncios</li><li>Cuentas ni registros</li><li>Servidores con tus canciones</li></ul></div></div>
+    </div>
+  </section>
+  <section class="band">
+    <div class="in faq">
+      <div><h2>Antes de comprarla</h2><p style="margin-top:16px">¿Otra duda? Mira la <a href="/moodal/support/">página de soporte</a> o escribe a <a href="mailto:moodal@dcmeier.dev">moodal@dcmeier.dev</a>.</p></div>
+      <div><details><summary>¿Compone la canción por mí?</summary><p>No. Te propone tonalidad, acordes y escalas según cómo quieres que suene cada parte, y tú decides. La letra y la melodía son tuyas.</p></details><details><summary>¿Tengo que saber teoría?</summary><p>No. Puedes elegir de oído: escuchas cada propuesta y te quedas con la que te guste. Si quieres saber por qué funciona, la explicación está ahí.</p></details><details><summary>¿Hace falta Apple Intelligence?</summary><p>No. Si tu dispositivo la tiene, Moodal la usa para entender lo que escribes al describir un sentimiento. Si no, usa su propio léxico de emociones.</p></details><details><summary>¿Se sincronizan las canciones entre el iPhone y el Mac?</summary><p>No. Cada dispositivo guarda las suyas. Para seguir con una canción en otro programa, expórtala en ChordPro o en MIDI.</p></details><details><summary>¿Qué pasa con mis datos?</summary><p>Tus canciones y tus grabaciones se quedan en tu dispositivo, y todo se procesa ahí. No hay cuentas ni anuncios, y la app no recoge datos. Los detalles están en la <a href="/moodal/privacy/">política de privacidad</a>.</p></details></div>
+    </div>
+  </section>
+  <section class="band end"><div class="in"><img src="/moodal/img/icon.png" alt="" width="96" height="96"><h2>¿Cómo quieres que suene tu próxima canción?</h2><span class="get">Próximamente en la App Store</span></div></section>
+</main>
+<footer><div class="in"><span>© 2026 David Calvo Meier · <a href="/">davidcalvomeier.dev</a></span><a href="/moodal/support/">Soporte</a><a href="/moodal/privacy/">Privacidad</a><a href="mailto:moodal@dcmeier.dev">moodal@dcmeier.dev</a></div></footer>
+<script src="/moodal/demo.js"></script>
 </body>
 </html>
