@@ -169,6 +169,7 @@ footer a { color: inherit; padding-block: 6px; }
   .pad-frame { width: 56%; border-width: 6px; border-radius: 12px; }
   .pad-frame img { border-radius: 6px; }
 }
-@media (max-width: 560px) { nav .opt { display: none; } .trio figure:nth-child(2) { margin-top: 24px; } .pair .phone + .phone { margin-top: 32px; } }
+@media (max-width: 680px) { nav .opt { display: none; } }
+@media (max-width: 560px) { .trio figure:nth-child(2) { margin-top: 24px; } .pair .phone + .phone { margin-top: 32px; } }
 @media (max-width: 345px) { nav { column-gap: 12px; } .get { padding-inline: 16px; } }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { animation: none !important; transition: none !important; } }
