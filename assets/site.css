@@ -14,7 +14,7 @@
   --night-line: #3a312b;
   --cream: #f3ebdd;
 
-  --display: "Bodoni Moda", "Didot", "Bodoni 72", Georgia, serif;
+  --display: "Fraunces", "Iowan Old Style", Georgia, serif;
   --body: "Hanken Grotesk", "Helvetica Neue", Helvetica, sans-serif;
   --mono: "DM Mono", ui-monospace, "SF Mono", Menlo, monospace;
 
@@ -87,14 +87,13 @@ a:hover { color: var(--red-ink); }
 }
 .hero h1 {
   font-family: var(--display);
-  font-weight: 500;
-  font-size: clamp(3.4rem, 9.2vw, 8.4rem);
-  line-height: .86;
-  letter-spacing: -.035em;
+  font-weight: 700;
+  font-size: clamp(3.2rem, 8.6vw, 7.8rem);
+  line-height: .9;
+  letter-spacing: -.03em;
   margin: 18px 0 22px;
-  font-variation-settings: "opsz" 96;
 }
-.hero h1 em { display: block; font-style: italic; font-weight: 400; color: var(--red); padding-left: .42em; }
+.hero h1 em { display: block; font-style: italic; font-weight: 600; color: var(--red); padding-left: .42em; }
 .roles { font: italic 500 clamp(1.1rem, 1.8vw, 1.35rem)/1.3 var(--display); }
 .roles i { color: var(--red); font-style: normal; padding: 0 .2em; }
 .lead { margin-top: 18px; font-size: 1.12rem; color: var(--ink-2); max-width: 30em; text-wrap: pretty; }
@@ -107,7 +106,7 @@ a:hover { color: var(--red-ink); }
   transition: padding .35s var(--ease), color .2s;
 }
 .sides a:hover { padding-left: 12px; color: var(--red-ink); }
-.sides b { font: 600 1.35rem/1 var(--display); }
+.sides b { font: 650 1.3rem/1 var(--display); }
 .sides .mono:first-child { color: var(--red); }
 .sides .dur { color: var(--muted); }
 
@@ -172,11 +171,11 @@ a:hover { color: var(--red-ink); }
 .side-a, .credits { max-width: var(--max); margin: 0 auto; }
 .side-head { display: flex; gap: clamp(16px, 3vw, 40px); align-items: flex-end; margin-bottom: clamp(40px, 6vw, 72px); }
 .side-letter {
-  font: italic 400 clamp(7rem, 17vw, 14rem)/.72 var(--display);
-  color: transparent; -webkit-text-stroke: 1.5px var(--red);
+  font: italic 600 clamp(7rem, 17vw, 14rem)/.72 var(--display);
+  color: transparent; -webkit-text-stroke: 2.5px var(--red);
   flex: none;
 }
-.side-head h2 { font: 500 clamp(2.8rem, 6vw, 5rem)/.95 var(--display); letter-spacing: -.03em; margin: 6px 0 14px; }
+.side-head h2 { font: 700 clamp(2.6rem, 5.6vw, 4.6rem)/1 var(--display); letter-spacing: -.025em; margin: 6px 0 14px; }
 .side-sub { font-size: 1.12rem; color: var(--ink-2); max-width: 34em; text-wrap: pretty; }
 
 /* ---------- Cara A ---------- */
@@ -201,7 +200,7 @@ a:hover { color: var(--red-ink); }
 .feature-copy { position: relative; padding-bottom: clamp(28px, 5vw, 64px); }
 .app-title { display: flex; align-items: center; gap: 16px; margin: 18px 0 6px; }
 .app-icon { width: 64px; border-radius: 15px; box-shadow: 0 0 0 2px #ffffff80, 0 10px 24px -8px #0005; }
-.app-feature h3 { font: 600 clamp(2.6rem, 5vw, 4rem)/1 var(--display); letter-spacing: -.02em; }
+.app-feature h3 { font: 700 clamp(2.6rem, 5vw, 4rem)/1 var(--display); letter-spacing: -.02em; }
 .tagline { font: italic 500 1.3rem/1.3 var(--display); margin-bottom: 12px; }
 .app-feature p { max-width: 32em; }
 .points { margin: 22px 0 28px; border-top: 1px solid #21120a40; }
@@ -247,7 +246,7 @@ a:hover { color: var(--red-ink); }
 }
 .app-card:hover .glyph { transform: rotate(-12deg) scale(1.08); opacity: .2; }
 .app-card .track span { background: var(--accent); color: #fff; }
-.app-card h3 { font: 600 2.4rem/1 var(--display); letter-spacing: -.02em; margin-top: 16px; }
+.app-card h3 { font: 700 2.3rem/1 var(--display); letter-spacing: -.02em; margin-top: 16px; }
 .app-card .tagline { color: var(--accent); filter: saturate(1.1) brightness(.8); margin-bottom: 6px; }
 .app-card > p:not(.track):not(.tagline) { color: var(--ink-2); }
 .card-foot { margin-top: auto; padding-top: 24px; display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
@@ -264,7 +263,7 @@ a:hover { color: var(--red-ink); }
 .bonus li { display: grid; grid-template-columns: 4rem 1fr; gap: 12px; padding: 4px 0 18px; }
 .bonus li + li { border-top: 1px solid var(--line); padding-top: 18px; }
 .bonus .yr { color: var(--muted); padding-top: 4px; }
-.bonus b { font: 600 1.3rem/1.2 var(--display); }
+.bonus b { font: 650 1.3rem/1.2 var(--display); }
 .bonus p { color: var(--ink-2); max-width: 46em; }
 
 /* ---------- Cara B ---------- */
@@ -316,7 +315,7 @@ a:hover { color: var(--red-ink); }
 .tracklist { border-top: 1.5px solid var(--cream); counter-reset: t; }
 .tracklist li { display: grid; grid-template-columns: 3.4rem 1fr; gap: 14px; padding: 22px 0; border-bottom: 1px solid var(--night-line); transition: background .3s; }
 .tracklist .num { color: #ff7a5c; padding-top: 8px; }
-.tracklist h3 { font: 500 clamp(1.5rem, 2.4vw, 2rem)/1.1 var(--display); letter-spacing: -.01em; }
+.tracklist h3 { font: 650 clamp(1.4rem, 2.2vw, 1.85rem)/1.15 var(--display); letter-spacing: -.01em; }
 .tracklist .meta { color: #b9ab99; margin: 6px 0 8px; }
 .tracklist p:not(.meta):not(.track-links) { color: #d8ccbb; }
 .tracklist .from-music h3 { font-style: italic; }
@@ -349,7 +348,7 @@ a:hover { color: var(--red-ink); }
 .end { background: var(--red); color: var(--cream); padding: clamp(64px, 9vw, 120px) var(--gutter) 40px; }
 .end-in { max-width: calc(var(--max) - 2 * var(--gutter)); margin: 0 auto; }
 .end .kicker { color: #fbd9cd; }
-.thanks { font: italic 400 clamp(3rem, 9vw, 8rem)/.9 var(--display); letter-spacing: -.03em; margin: 14px 0 40px; }
+.thanks { font: italic 600 clamp(2.8rem, 8.4vw, 7.4rem)/.95 var(--display); letter-spacing: -.03em; margin: 14px 0 40px; }
 .social { display: flex; flex-wrap: wrap; gap: 12px 34px; font-size: 1.15rem; font-weight: 500; }
 .social a { text-decoration: none; border-bottom: 1.5px solid #f3ebdd80; padding-bottom: 2px; }
 .social a:hover { color: var(--ink); border-color: var(--ink); }
