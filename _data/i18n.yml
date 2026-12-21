@@ -1,0 +1,92 @@
+# Textos de la interfaz de la portada en cada idioma.
+# Los textos de las apps, la música y el CV están en sus propios archivos:
+# en cada entrada, el bloque "en:" lleva la traducción al inglés.
+# Donde aparece %s, se sustituye por el nombre de la app.
+
+es:
+  title: "David Calvo Meier · Apps y música"
+  description: "Desarrollador de apps para iPhone, iPad y Mac, y músico. Setlink, Mandu, Moodal y lo que suena en la Cara B."
+  home_url: /
+  other_url: /en/
+  other_lang: en
+  other_label: English
+  other_short: EN
+  skip: Saltar al contenido
+  home: Inicio
+  sections: Secciones
+  apps: Apps
+  music: Música
+  credits: Créditos
+  side_a: Cara A
+  side_b: Cara B
+  notes: Notas
+  tracks: pistas
+  stereo: Estéreo
+  roles: [Desarrollador, Músico, Director de escena]
+  lead: "Programo apps para iPhone, iPad y Mac, y hago música. A veces las dos cosas a la vez: así nacieron Setlink y Moodal."
+  photo_alt: David Calvo Meier, con camisa de cuadros y los brazos cruzados
+  ticker: [Acordes, Setlists]
+  apps_sub: Apps propias, pensadas, diseñadas y programadas de principio a fin.
+  download: Descargar en la App Store
+  see_site: Ver la web de %s
+  soon: Próximamente
+  on_store: En la App Store ↗
+  more: Más sobre %s
+  bonus: Pistas extra
+  see: Ver
+  what_i_play: Lo que toco
+  listen: Escucha
+  b_to_a_title: De la Cara B a la Cara A
+  b_to_a_text: 'Tocar en varios grupos me ha llevado a hacer herramientas para músicos: <a href="/setlink/">Setlink</a> y <a href="/moodal/">Moodal</a> están en la Cara A.'
+  credits_kicker: Notas del disco
+  credits_sub: Antes de programar estudié Dirección Escénica y dirigí teatro. Desde 2017 hago software, sobre todo frontend, y hoy soy Engineering Manager en Plain Concepts. Por mi cuenta, hago apps.
+  experience: Experiencia
+  education: Formación
+  awards: Reconocimientos
+  end_kicker: Fin del disco
+  thanks: Gracias por escuchar.
+  job_title: Desarrollador de software
+
+en:
+  title: "David Calvo Meier · Apps and music"
+  description: "iPhone, iPad and Mac app developer and musician. Setlink, Mandu, Moodal and what's playing on Side B."
+  home_url: /en/
+  other_url: /
+  other_lang: es
+  other_label: Español
+  other_short: ES
+  skip: Skip to content
+  home: Home
+  sections: Sections
+  apps: Apps
+  music: Music
+  credits: Credits
+  side_a: Side A
+  side_b: Side B
+  notes: Notes
+  tracks: tracks
+  stereo: Stereo
+  roles: [Developer, Musician, Stage director]
+  lead: "I build apps for iPhone, iPad and Mac, and I make music. Sometimes both at once: that's how Setlink and Moodal were born."
+  photo_alt: David Calvo Meier in a plaid shirt with his arms crossed
+  ticker: [Chords, Setlists]
+  apps_sub: My own apps, conceived, designed and built from start to finish.
+  download: Download on the App Store
+  see_site: Visit the %s website
+  soon: Coming soon
+  on_store: On the App Store ↗
+  more: More about %s
+  bonus: Bonus tracks
+  see: See
+  what_i_play: What I play
+  listen: Listen
+  b_to_a_title: From Side B to Side A
+  b_to_a_text: 'Playing in several bands led me to build tools for musicians: <a href="/setlink/en/">Setlink</a> and <a href="/moodal/en/">Moodal</a> are on Side A.'
+  credits_kicker: Liner notes
+  credits_sub: Before programming I studied Stage Direction and directed theatre. I've been building software since 2017, mostly frontend, and today I'm an Engineering Manager at Plain Concepts. On my own time, I make apps.
+  experience: Experience
+  education: Education
+  awards: Recognition
+  end_kicker: End of the record
+  thanks: Thanks for listening.
+  job_title: Software developer

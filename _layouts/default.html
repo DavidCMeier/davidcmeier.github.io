@@ -1,17 +1,23 @@
 <!doctype html>
-<html lang="{{ site.lang | default: 'es' }}">
+{%- assign L = page.lang | default: site.lang -%}
+{%- assign t = site.data.i18n[L] %}
+<html lang="{{ L }}">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{% if page.title %}{{ page.title }}{% else %}{{ site.title }}{% endif %}</title>
-  <meta name="description" content="{{ page.description | default: site.description }}">
+  <title>{{ page.title | default: t.title | default: site.title }}</title>
+  <meta name="description" content="{{ page.description | default: t.description | default: site.description }}">
   <meta name="theme-color" content="#ece4d6">
   <link rel="canonical" href="{{ page.url | replace: 'index.html', '' | absolute_url }}">
+  <link rel="alternate" hreflang="es" href="{{ '/' | absolute_url }}">
+  <link rel="alternate" hreflang="en" href="{{ '/en/' | absolute_url }}">
+  <link rel="alternate" hreflang="x-default" href="{{ '/' | absolute_url }}">
   <link rel="icon" href="/favicon.png">
 
   <meta property="og:type" content="website">
-  <meta property="og:title" content="{{ site.title }}">
-  <meta property="og:description" content="{{ page.description | default: site.description }}">
+  <meta property="og:locale" content="{% if L == 'en' %}en_US{% else %}es_ES{% endif %}">
+  <meta property="og:title" content="{{ page.title | default: t.title | default: site.title }}">
+  <meta property="og:description" content="{{ page.description | default: t.description | default: site.description }}">
   <meta property="og:url" content="{{ page.url | replace: 'index.html', '' | absolute_url }}">
   <meta property="og:image" content="{{ '/images/david-og.jpg' | absolute_url }}">
   <meta name="twitter:card" content="summary">

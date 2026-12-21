@@ -1,5 +1,6 @@
 # Cara B · Música.
 # Lo que lleve tbd: true sale en la web marcado como "por completar".
+# en: traducción al inglés (el bloque de abajo del todo y el de cada entrada).
 
 intro: >-
   Toco el bajo y la guitarra. Rock, pop, jazz o big band: me apunto a lo que suene bien.
@@ -27,6 +28,10 @@ projects:
     role: Bajo
     years: 2026 — hoy
     note: Banda de versiones de pop-rock español de los 80, 90 y 2000, llevadas a un terreno muy rockero. Cerca de 50 conciertos en su primer año por Almería y Granada.
+    en:
+      role: Bass
+      years: 2026 — now
+      note: A covers band playing Spanish pop-rock from the 80s, 90s and 2000s, pushed into heavier rock territory. Close to 50 gigs in its first year across Almería and Granada.
     links:
       - label: Web
         url: https://ellegadoband.com
@@ -36,6 +41,9 @@ projects:
     role: Guitarra
     years: 2025
     note: Grupo de rock con canción propia. «Around The Now» salió en octubre de 2025.
+    en:
+      role: Guitar
+      note: A rock band with original music. "Around The Now" came out in October 2025.
     links:
       - label: Spotify
         url: https://open.spotify.com/intl-es/artist/02cGpOXB24NEFhiseUx0BW
@@ -44,9 +52,15 @@ projects:
   - name: Ada's Trio Jazz Band
     role: Bajo
     note: Trío de jazz.
+    en:
+      role: Bass
+      note: A jazz trio.
   - name: Big Band MA de Fines
     role: Bajo
     note: Big band de Fines, en Almería.
+    en:
+      role: Bass
+      note: A big band from Fines, in Almería.
 
 # Dónde escucharte. type: spotify | youtube | bandcamp | soundcloud | link
 # Con "embed" (la URL de inserción) se muestra el reproductor en la página.
@@ -54,8 +68,28 @@ listen_title: Escucha · Demure, «Around The Now»
 listen:
   - type: spotify
     label: «Around The Now» en Spotify
+    en:
+      label: '"Around The Now" on Spotify'
     url: https://open.spotify.com/track/5Vz4JAsSDcncLT5PQW4OHM
     embed: https://open.spotify.com/embed/track/5Vz4JAsSDcncLT5PQW4OHM?utm_source=generator&theme=0
   - type: link
     label: En Apple Music
     url: https://music.apple.com/es/album/around-the-now/1842464580?i=1842464582
+    en:
+      label: On Apple Music
+      url: https://music.apple.com/us/album/around-the-now/1842464580?i=1842464582
+
+# Textos de esta sección en inglés.
+en:
+  intro: >-
+    I play bass and guitar. Rock, pop, jazz or big band: if it sounds good, I'm in.
+    Setlink and Moodal grew out of rehearsals and gigs.
+  photo_alt: David playing an electric bass in a rehearsal room, wearing a palm-print shirt
+  photo_caption: On bass
+  listen_title: 'Listen · Demure, "Around The Now"'
+  instruments:
+    - name: Electric bass
+    - name: Guitar
+    - name: Pop-rock
+    - name: Jazz
+    - name: Big band

@@ -2,11 +2,17 @@
   position: Engineering Manager
   duration: 2023 &mdash; Actualidad
   summary: Gestión de personas y equipos de desarrollo.
+  en:
+    duration: 2023 &mdash; Present
+    summary: Managing people and software development teams.
 
 - company: Plain Concepts
   position: Software Developer
   duration: Julio, 2021 &mdash; 2023
   summary: Desarrollo especializado en frontend y gestión de proyectos. He dado formaciones de Angular.
+  en:
+    duration: July 2021 &mdash; 2023
+    summary: Frontend development and project management. I also taught Angular training courses.
   items:
     - "Frontend: Angular 11 en adelante, webcomponentes, canvas, reproductor de vídeo web para visualizar h264, Typescript, consumo de APIs internas y externas, HTML, CSS3, SCSS"
     - "Base de datos: Sql Server"
@@ -16,6 +22,10 @@
   position: Desarrollador FrontEnd
   duration: Octubre, 2019 &mdash; Julio, 2021
   summary: Desarrollo de la parte front de la web y de las aplicaciones internas.
+  en:
+    position: Frontend Developer
+    duration: October 2019 &mdash; July 2021
+    summary: Frontend development for the website and the internal applications.
   items:
     - "Frontend: Angular 8 y 9, Angular universal (SSR), Typescript, consumo de APIs internas y externas, HTML, CSS3, SCSS"
     - "Backend: Node"
@@ -26,6 +36,10 @@
   position: Desarrollador Fullstack
   duration: Octubre, 2017 &mdash; octubre, 2019
   summary: Desarrollo de la intranet corporativa realizando aplicaciones diversas como un gestor de roles (Desarrollada en Java / Spring e Ionic 4), un gestor de proyector (Desarrollada en Java / Spring e Ionic 3) y una aplicación de solicitud de menús para los empleados (Ionic 3). También he dado soporte general a todo el conjunto de aplicaciones de la intranet.
+  en:
+    position: Full-stack Developer
+    duration: October 2017 &mdash; October 2019
+    summary: Built applications for the corporate intranet, such as a role manager (Java / Spring and Ionic 4), a project manager (Java / Spring and Ionic 3) and a meal ordering app for employees (Ionic 3). I also provided general support across all the intranet applications.
   items:
     - "Frontend: Angular 4,5,6 y 7, Ionic 3 y 4, Typescript"
     - "Backend: Java 8, Spring, Maven"
