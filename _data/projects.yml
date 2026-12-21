@@ -1,6 +1,9 @@
 - project: Asociación de Divulgación Científica de la región de Murcia
   role: Secretario y fundador
   duration: 2013 &mdash; 2014
+  en:
+    project: Science Outreach Association of the Region of Murcia
+    role: Secretary and founder
   description: Iniciativa sin ánimo de lucro que pretende acercar la ciencia y nuevas tecnologías a todas las edades.
   items:
     - <a href="http://murciadivulga.com" target="_blank">ADCMurcia</a>
@@ -8,6 +11,10 @@
 - project: Centro de investigación y divulgación de astronomía del mediterráneo
   role: Socio
   duration: 2011 &mdash; Actualidad
+  en:
+    project: Mediterranean Astronomy Research and Outreach Centre (CIDAM)
+    role: Member
+    duration: 2011 &mdash; Present
   description: Asociación de astronomía que organiza eventos de divulgación astronómica.
   items:
     - <a href="http://www.cidam.es/" target="_blank">CIDAM</a>

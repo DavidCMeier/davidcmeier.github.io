@@ -1,6 +1,7 @@
 # Cara A · Apps. El orden aquí es el orden de la web.
 # status: live | soon
 # featured: true pinta la tarjeta grande con capturas (pon solo una).
+# en: traducción al inglés de los textos de cada entrada (y la web en inglés de la app).
 
 main:
   - id: setlink
@@ -26,6 +27,19 @@ main:
       - Sincroniza la banda por Wi‑Fi o Bluetooth
       - Modo directo a pantalla completa, con pedal
       - Transporta, importa ChordPro y PDF, anota con Apple Pencil
+    en:
+      tagline: Chords and setlists for the whole band
+      summary: The leader moves to the next song and every musician's screen follows at once, each with their own key, capo and text size. No internet, no accounts.
+      page: /setlink/en/
+      shots:
+        - src: /setlink/img/song-en.webp
+          alt: A song in Setlink with the chords above the lyrics
+        - src: /setlink/img/band-en.webp
+          alt: Setlink's band screen with three musicians connected
+      points:
+        - Syncs the band over Wi‑Fi or Bluetooth
+        - Full-screen live mode, with pedal support
+        - Transpose, import ChordPro and PDF, annotate with Apple Pencil
 
   - id: mandu
     track: A2
@@ -39,6 +53,10 @@ main:
     page: /mandu/
     icon: /mandu/img/icon.png
     store: https://apps.apple.com/app/id6818871608
+    en:
+      tagline: Your iPhone is now your TV remote
+      summary: Controls a Samsung smart TV over Wi‑Fi. D‑pad, volume, voice search, power and a Home Screen widget, with no extra hardware.
+      page: /mandu/en/
 
   - id: moodal
     track: A3
@@ -51,6 +69,10 @@ main:
     accent: "#c4472a"
     icon: /moodal/img/icon.png
     page: /moodal/
+    en:
+      tagline: Write from what you feel
+      summary: Give each part of your song a feeling and Moodal suggests the harmony, how to play every chord and the scales for the melody. Sing over it and it turns your melody into notes.
+      page: /moodal/en/
 
 # Pistas extra: proyectos anteriores, más pequeños.
 bonus:
@@ -59,6 +81,12 @@ bonus:
     note: 1.º puesto en el Hackathon PEUM. App para que directores de cine compartan espacios de rodaje. Con Miguel Manzano y Miguel Abellán.
     link: https://github.com/lgdvue
     link_label: Equipo LGdVue
+    en:
+      note: First place at the PEUM Hackathon. An app for film directors to share shooting locations. With Miguel Manzano and Miguel Abellán.
+      link_label: Team LGdVue
   - name: Proyecto final DAW
     year: 2018
     note: Proyecto final del ciclo de Desarrollo de Aplicaciones Web, con la máxima nota. Localiza puntos de recarga para coches eléctricos a lo largo de un trayecto.
+    en:
+      name: Web development final project
+      note: Final project for my web application development degree, awarded the top grade. It finds electric car charging points along a route.

@@ -1,10 +1,17 @@
 - degree: Graduado Superior en Desarrollo de Aplicaciones Web
   uni: I.E.S. Severo Ochoa (Elche) / I.E.S. Jaroso (Cuevas de almanzora)
   year: Junio 2018
+  en:
+    degree: Higher Technical Diploma in Web Application Development
+    year: June 2018
   awards:
     - Calificación media de 8,7, obteniendo la máxima calificación posible en el proyecto final realizando una aplicación para localizar puntos de recargas de coches eléctricos en un trayecto.
 - degree: Licenciado en Dirección Escénica
   uni: Escuela Superior de arte dramático de Murcia
   year: Junio 2013
+  en:
+    degree: Degree in Stage Direction
+    uni: Murcia School of Dramatic Arts (ESAD Murcia)
+    year: June 2013
   awards:
     - Calificación de 7,7 obteniendo matricula de honor en la asignatura de Seminarios(cine). Realización de varias obras de teatro como director y gestionando equipos de entre 3 y 10 personas.

@@ -78,6 +78,8 @@ a:hover { color: var(--red-ink); }
 .top nav a { text-decoration: none; font-weight: 500; font-size: .95rem; display: inline-flex; gap: 8px; align-items: baseline; padding-block: 8px; }
 .top nav .mono { color: var(--red); font-size: .72rem; }
 .top nav a:hover { color: var(--red-ink); }
+.top nav .lang { border: 1px solid currentColor; border-radius: 999px; padding: 5px 12px 4px; align-self: center; font-size: .85rem; }
+.top nav .lang .short { display: none; }
 
 /* ---------- Portada ---------- */
 .hero {
@@ -372,11 +374,20 @@ a:hover { color: var(--red-ink); }
 @media (max-width: 560px) {
   body { font-size: 16px; }
   .top nav a .mono { display: none; }
-  .top nav { gap: 16px; }
+  .top nav { gap: 14px; }
+  .top nav .lang { padding: 4px 9px 3px; }
+  .top nav .lang .long { display: none; }
+  .top nav .lang .short { display: inline; }
   .side-head { flex-direction: column; align-items: flex-start; gap: 0; }
   .side-letter { font-size: 6rem; margin-bottom: 14px; }
   .sides a { grid-template-columns: 4.4rem 1fr auto; }
   .shot { border-width: 6px; border-radius: 20px 20px 0 0; }
+}
+
+@media (max-width: 380px) {
+  .top { gap: 10px; }
+  .top nav { gap: 10px; }
+  .top nav a { font-size: .86rem; }
 }
 
 @media (prefers-reduced-motion: reduce) {
