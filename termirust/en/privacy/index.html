@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy · TermiRust</title>
+  <meta name="description" content="Privacy policy of TermiRust, the terminal for several sessions.">
+  <link rel="canonical" href="https://davidcalvomeier.dev/termirust/en/privacy/">
+  <link rel="alternate" hreflang="es" href="https://davidcalvomeier.dev/termirust/privacy/">
+  <link rel="alternate" hreflang="en" href="https://davidcalvomeier.dev/termirust/en/privacy/">
+  <link rel="alternate" hreflang="x-default" href="https://davidcalvomeier.dev/termirust/en/privacy/">
+  <link rel="icon" href="/termirust/img/icon.png">
+  <link rel="apple-touch-icon" href="/termirust/img/apple-touch-icon.png">
+  <link rel="stylesheet" href="/termirust/style.css">
+</head>
+<body>
+  <header class="site">
+    <div class="wrap">
+      <a class="brand" href="/termirust/en/"><img class="logo" src="/termirust/img/icon.png" alt="" width="34" height="34">TermiRust</a>
+      <nav>
+        <a href="https://github.com/DavidCMeier/termirust-app/issues">Support</a>
+        <a href="/termirust/en/privacy/">Privacy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <article>
+      <h1>Privacy policy</h1>
+      <p class="updated">Last updated: December 25, 2026</p>
+
+      <p>TermiRust is a terminal for Mac and Windows. The data controller is David Calvo Meier (contact: <a href="https://github.com/DavidCMeier/termirust-app/issues">support page</a>). In short: <strong>TermiRust doesn’t collect, send or share any of your data.</strong> It has no user accounts, analytics, advertising or tracking, and it doesn’t connect to the internet.</p>
+
+      <h2>What is stored on your computer</h2>
+      <p>So that your sessions come back when you open the app, they are saved in your user folder. Other users of the computer can’t read them, unless they are administrators:</p>
+      <ul>
+        <li><strong>The list of sessions</strong>: their name, their folder, the last command they ran and, if it was an agent such as Claude Code, which conversation was open.</li>
+        <li><strong>The text they had</strong>: it’s saved when you quit and deleted when it’s restored. It may include passwords or keys that were shown on screen.</li>
+        <li><strong>Your settings</strong>, in a file you can open and change.</li>
+      </ul>
+      <p>If you don’t want the text to reach the disk, set <code>guardar_pantalla = false</code> in the settings. With <code>recuperar_sesiones = false</code>, sessions don’t come back either.</p>
+
+      <h2>Claude Code and Codex</h2>
+      <p>Tokens and agents only appear if you install the plugin for each one. The plugin reports them to TermiRust inside your computer, without going through the internet, and does nothing outside TermiRust.</p>
+
+      <h2>What you run in the terminal</h2>
+      <p>The programs you open inside TermiRust, such as an agent, <code>git</code> or <code>ssh</code>, may connect to the internet, as in any other terminal. What they do with your data depends on each of them. Links open in your browser, only when you click them.</p>
+
+      <h2>The download</h2>
+      <p>The Mac version is downloaded from GitHub, and the Windows one will be in the Microsoft Store. Each company handles the download data under its own policy: <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub’s</a> and <a href="https://privacy.microsoft.com/privacystatement">Microsoft’s</a>. The developer can see how many downloads there are and, in the Store, the usage statistics and crash reports gathered by Microsoft, which don’t say who you are.</p>
+
+      <h2>Children</h2>
+      <p>TermiRust doesn’t collect data from anyone, including children.</p>
+
+      <h2>Your rights</h2>
+      <p>Since the developer holds no data about you, there is nothing to access or delete on their side. On Windows, if you install it from the Store, what it saved is deleted when you uninstall it. On the Mac, delete these folders too:</p>
+      <ul>
+        <li><code>~/Library/Application Support/TermiRust</code></li>
+        <li><code>~/Library/Caches/TermiRust</code></li>
+        <li><code>~/.config/termirust</code></li>
+      </ul>
+      <p>If you have any questions, ask on the <a href="https://github.com/DavidCMeier/termirust-app/issues">support page</a>. It’s public, so don’t include personal data. You can also file a complaint with the <a href="https://www.aepd.es/">Spanish Data Protection Agency</a>.</p>
+
+      <h2>Changes</h2>
+      <p>If this policy changes, the new version will be published at this same address with its date.</p>
+    </article>
+  </main>
+
+  <footer class="site">
+    <div class="wrap">© 2026 David Calvo Meier · <a href="https://github.com/DavidCMeier/termirust-app/issues">Support</a> · <a href="/termirust/privacy/" lang="es" hreflang="es">Español</a></div>
+  </footer>
+</body>
+</html>

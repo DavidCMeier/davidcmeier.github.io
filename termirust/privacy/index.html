@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacidad · TermiRust</title>
+  <meta name="description" content="Política de privacidad de TermiRust, el terminal para varias sesiones.">
+  <link rel="canonical" href="https://davidcalvomeier.dev/termirust/privacy/">
+  <link rel="alternate" hreflang="es" href="https://davidcalvomeier.dev/termirust/privacy/">
+  <link rel="alternate" hreflang="en" href="https://davidcalvomeier.dev/termirust/en/privacy/">
+  <link rel="alternate" hreflang="x-default" href="https://davidcalvomeier.dev/termirust/en/privacy/">
+  <link rel="icon" href="/termirust/img/icon.png">
+  <link rel="apple-touch-icon" href="/termirust/img/apple-touch-icon.png">
+  <link rel="stylesheet" href="/termirust/style.css">
+</head>
+<body>
+  <header class="site">
+    <div class="wrap">
+      <a class="brand" href="/termirust/"><img class="logo" src="/termirust/img/icon.png" alt="" width="34" height="34">TermiRust</a>
+      <nav>
+        <a href="https://github.com/DavidCMeier/termirust-app/issues">Soporte</a>
+        <a href="/termirust/privacy/">Privacidad</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <article>
+      <h1>Política de privacidad</h1>
+      <p class="updated">Última actualización: 25 de diciembre de 2026 · <a href="/termirust/en/privacy/" lang="en" hreflang="en">In English</a></p>
+
+      <p>TermiRust es un terminal para Mac y Windows. El responsable es David Calvo Meier (contacto: <a href="https://github.com/DavidCMeier/termirust-app/issues">página de soporte</a>). En resumen: <strong>TermiRust no recoge, no envía y no comparte ningún dato tuyo.</strong> No tiene cuentas de usuario, analíticas, publicidad ni rastreo, y no se conecta a internet.</p>
+
+      <h2>Lo que se guarda en tu equipo</h2>
+      <p>Para que las sesiones vuelvan al abrir la aplicación, se guardan en tu carpeta de usuario. Los demás usuarios del equipo no pueden leerlas, salvo que sean administradores:</p>
+      <ul>
+        <li><strong>La lista de sesiones</strong>: su nombre, su carpeta, la última orden que ejecutaron y, si era un agente como Claude Code, qué conversación tenía abierta.</li>
+        <li><strong>El texto que tenían</strong>: se guarda al salir y se borra al recuperarlo. Puede incluir contraseñas o claves que se hayan visto en pantalla.</li>
+        <li><strong>Tus ajustes</strong>, en un fichero que puedes abrir y cambiar.</li>
+      </ul>
+      <p>Si no quieres que el texto llegue al disco, pon <code>guardar_pantalla = false</code> en los ajustes. Con <code>recuperar_sesiones = false</code> tampoco vuelven las sesiones.</p>
+
+      <h2>Claude Code y Codex</h2>
+      <p>Los tokens y los agentes solo aparecen si instalas el plugin de cada uno. El plugin se los cuenta a TermiRust dentro de tu equipo, sin pasar por internet, y fuera de TermiRust no hace nada.</p>
+
+      <h2>Lo que ejecutas en el terminal</h2>
+      <p>Los programas que abres dentro de TermiRust, como un agente, <code>git</code> o <code>ssh</code>, sí pueden conectarse a internet, igual que en cualquier otro terminal. Lo que hacen con tus datos depende de cada uno. Los enlaces se abren en tu navegador, solo cuando los pulsas.</p>
+
+      <h2>La descarga</h2>
+      <p>La versión para Mac se descarga de GitHub, y la de Windows estará en la tienda de Microsoft. Cada empresa trata los datos de la descarga según su política: la <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">de GitHub</a> y la <a href="https://privacy.microsoft.com/privacystatement">de Microsoft</a>. El desarrollador puede ver cuántas descargas hay y, en la tienda, las estadísticas de uso y los informes de fallos que reúne Microsoft, que no le dicen quién eres.</p>
+
+      <h2>Menores</h2>
+      <p>TermiRust no recoge datos de nadie, tampoco de menores.</p>
+
+      <h2>Tus derechos</h2>
+      <p>Como el desarrollador no guarda datos tuyos, no hay nada que consultar o borrar por su parte. En Windows, si la instalas desde la tienda, lo que guarda se borra al desinstalarla. En el Mac, borra también estas carpetas:</p>
+      <ul>
+        <li><code>~/Library/Application Support/TermiRust</code></li>
+        <li><code>~/Library/Caches/TermiRust</code></li>
+        <li><code>~/.config/termirust</code></li>
+      </ul>
+      <p>Para cualquier duda, escribe en la <a href="https://github.com/DavidCMeier/termirust-app/issues">página de soporte</a>. Es pública, así que no pongas en ella datos personales. También puedes reclamar ante la <a href="https://www.aepd.es/">Agencia Española de Protección de Datos</a>.</p>
+
+      <h2>Cambios</h2>
+      <p>Si esta política cambia, la nueva versión se publicará en esta misma dirección con su fecha.</p>
+    </article>
+  </main>
+
+  <footer class="site">
+    <div class="wrap">© 2026 David Calvo Meier · <a href="https://github.com/DavidCMeier/termirust-app/issues">Soporte</a> · <a href="/termirust/en/privacy/" lang="en" hreflang="en">English</a></div>
+  </footer>
+</body>
+</html>
