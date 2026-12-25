@@ -1,5 +1,6 @@
 # Cara A · Apps. El orden aquí es el orden de la web.
 # status: live | soon
+# store: ficha en la App Store. download: página de descarga, para lo que no está en la App Store.
 # featured: true pinta la tarjeta grande con capturas (pon solo una).
 # en: traducción al inglés de los textos de cada entrada (y la web en inglés de la app).
 
@@ -73,6 +74,24 @@ main:
       tagline: Write from what you feel
       summary: Give each part of your song a feeling and Moodal suggests the harmony, how to play every chord and the scales for the melody. Sing over it and it turns your melody into notes.
       page: /moodal/en/
+
+  - id: termirust
+    track: A4
+    name: TermiRust
+    tagline: Todas tus sesiones, de un vistazo
+    summary: Un terminal para trabajar en varias cosas a la vez. Una barra dice qué hace cada sesión y cuál te espera, también con Claude Code y Codex. Lo cierras y, al volver, todo sigue ahí.
+    platforms: Mac · Windows, pronto
+    year: 2026
+    status: live
+    accent: "#3d7d2a"
+    icon: /termirust/img/icon.png
+    page: /termirust/
+    download: https://github.com/DavidCMeier/termirust-app/releases/latest
+    en:
+      tagline: All your sessions at a glance
+      summary: A terminal for working on several things at once. A sidebar shows what each session is doing and which one needs you, Claude Code and Codex included. Quit it, and it’s all still there when you’re back.
+      platforms: Mac · Windows, soon
+      page: /termirust/en/
 
 # Pistas extra: proyectos anteriores, más pequeños.
 bonus:

@@ -5,7 +5,7 @@
 
 es:
   title: "David Calvo Meier · Apps y música"
-  description: "Desarrollador de apps para iPhone, iPad y Mac, y músico. Setlink, Mandu, Moodal y lo que suena en la Cara B."
+  description: "Desarrollador de apps para iPhone, iPad y Mac, y músico. Setlink, Mandu, Moodal, TermiRust y lo que suena en la Cara B."
   home_url: /
   other_url: /en/
   other_lang: en
@@ -31,6 +31,7 @@ es:
   see_site: Ver la web de %s
   soon: Próximamente
   on_store: En la App Store ↗
+  free_download: Descarga gratis ↗
   more: Más sobre %s
   bonus: Pistas extra
   see: Ver
@@ -49,7 +50,7 @@ es:
 
 en:
   title: "David Calvo Meier · Apps and music"
-  description: "iPhone, iPad and Mac app developer and musician. Setlink, Mandu, Moodal and what's playing on Side B."
+  description: "iPhone, iPad and Mac app developer and musician. Setlink, Mandu, Moodal, TermiRust and what's playing on Side B."
   home_url: /en/
   other_url: /
   other_lang: es
@@ -75,6 +76,7 @@ en:
   see_site: Visit the %s website
   soon: Coming soon
   on_store: On the App Store ↗
+  free_download: Free download ↗
   more: More about %s
   bonus: Bonus tracks
   see: See
