@@ -8,7 +8,7 @@ La portada es un disco: **Cara A** (apps), **Cara B** (música) y **Créditos** 
 
 | Qué | Archivo |
 | --- | --- |
-| Apps (Setlink, Moodal, Mandu y pistas extra) | `_data/apps.yml` |
+| Apps (Setlink, Moodal, Mandu, TermiRust y pistas extra) | `_data/apps.yml` |
 | Música: instrumentos, proyectos y reproductores | `_data/music.yml` |
 | Experiencia, formación, reconocimientos | `_data/experience.yml`, `_data/education.yml`, `_data/awards.yml`, `_data/projects.yml` |
 | Textos de la interfaz (menús, botones, títulos) en español e inglés | `_data/i18n.yml` |
@@ -21,7 +21,7 @@ En `_data/music.yml`, lo marcado con `tbd: true` sale en la web como "por comple
 
 La portada en inglés está en `/en/`. En los archivos de `_data`, cada entrada lleva el texto en español y, en un bloque `en:`, su traducción. Si a una entrada le falta `en:`, la versión inglesa usa el texto en español.
 
-Las páginas de cada app (`/setlink/`, `/moodal/`, `/mandu/`) son HTML independiente y no usan el layout.
+Las páginas de cada app (`/setlink/`, `/moodal/`, `/mandu/`, `/termirust/`) son HTML independiente y no usan el layout.
 
 ## Probarlo en local
 

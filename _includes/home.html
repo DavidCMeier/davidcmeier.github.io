@@ -115,12 +115,12 @@
       {%- assign app_page = tx.page | default: app.page -%}
       <article class="app-card reveal" style="--accent: {{ app.accent }}" aria-labelledby="app-{{ app.id }}">
         {% if app.glyph %}<span class="glyph" aria-hidden="true">{{ app.glyph }}</span>{% endif %}
-        <p class="track mono"><span>{{ app.track }}</span> {{ app.platforms }}</p>
+        <p class="track mono"><span>{{ app.track }}</span> {{ tx.platforms | default: app.platforms }}</p>
         <h3 id="app-{{ app.id }}">{% if app.icon %}<img class="card-icon" src="{{ app.icon }}" width="44" height="44" alt="">{% endif %}{{ app.name }}</h3>
         <p class="tagline">{{ tx.tagline | default: app.tagline }}</p>
         <p>{{ tx.summary | default: app.summary }}</p>
         <div class="card-foot">
-          {% if app.status == 'soon' %}<span class="badge mono">{{ t.soon }}</span>{% elsif app.store %}<a class="badge badge-live mono" href="{{ app.store }}">{{ t.on_store }}</a>{% endif %}
+          {% if app.status == 'soon' %}<span class="badge mono">{{ t.soon }}</span>{% elsif app.store %}<a class="badge badge-live mono" href="{{ app.store }}">{{ t.on_store }}</a>{% elsif app.download %}<a class="badge badge-live mono" href="{{ app.download }}">{{ t.free_download }}</a>{% endif %}
           <a class="more" href="{{ app_page }}">{{ t.more | replace: '%s', app.name }} <span aria-hidden="true">→</span></a>
         </div>
       </article>

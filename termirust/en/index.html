@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TermiRust · All your sessions at a glance</title>
+  <meta name="description" content="A terminal for working on several things at once. A sidebar shows what each session is doing and which one needs you, Claude Code and Codex included. Free for Mac.">
+  <meta name="theme-color" content="#93cf74">
+  <link rel="canonical" href="https://davidcalvomeier.dev/termirust/en/">
+  <link rel="alternate" hreflang="es" href="https://davidcalvomeier.dev/termirust/">
+  <link rel="alternate" hreflang="en" href="https://davidcalvomeier.dev/termirust/en/">
+  <link rel="alternate" hreflang="x-default" href="https://davidcalvomeier.dev/termirust/en/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="TermiRust · All your sessions at a glance">
+  <meta property="og:description" content="A terminal for working on several things at once. A sidebar shows what each session is doing and which one needs you, Claude Code and Codex included. Free for Mac.">
+  <meta property="og:url" content="https://davidcalvomeier.dev/termirust/en/">
+  <meta property="og:image" content="https://davidcalvomeier.dev/termirust/img/og-en.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/termirust/img/icon.png">
+  <link rel="apple-touch-icon" href="/termirust/img/apple-touch-icon.png">
+  <link rel="stylesheet" href="/termirust/landing.css">
+</head>
+<body>
+<header class="band hero">
+  <div class="in">
+    <nav>
+      <a class="brand" href="/termirust/en/"><img src="/termirust/img/icon.png" alt="" width="36" height="36">TermiRust</a>
+      <a class="opt" href="#sesiones">How it works</a><a class="opt" href="#paneles">Panes</a><a class="opt" href="#descarga">Download</a><a href="https://github.com/DavidCMeier/termirust-app/issues">Support</a>
+      <a href="/termirust/" hreflang="es" lang="es">Español</a>
+    </nav>
+    <div class="say">
+      <h1>All your sessions at a <span class="caret">glance</span></h1>
+      <p class="lead">TermiRust is a terminal for working on several things at once. A sidebar tells you what each session is about, what it’s running, and whether it’s working, waiting for you or done, Claude Code and Codex included.</p>
+      <a class="get" href="https://github.com/DavidCMeier/termirust-app/releases/latest">Download for Mac</a>
+      <p class="note">Free for Macs with Apple silicon and macOS 11 or later · Coming soon to the Microsoft Store for Windows · App in Spanish for now</p>
+    </div>
+    <div class="stage" role="group" aria-label="Demo: go to the session that needs you and answer it" data-t="{&quot;work&quot;:&quot;working&quot;,&quot;wait&quot;:&quot;needs you&quot;,&quot;done&quot;:&quot;done&quot;,&quot;go&quot;:&quot;Go to the one that needs you&quot;,&quot;nobody&quot;:&quot;Nobody needs you&quot;,&quot;yes&quot;:&quot;Yes&quot;,&quot;no&quot;:&quot;No&quot;,&quot;pct&quot;:&quot;%&quot;,&quot;login&quot;:{&quot;name&quot;:&quot;Fix the login&quot;,&quot;dir&quot;:&quot;~/api&quot;,&quot;branch&quot;:&quot;login&quot;,&quot;lines&quot;:[[[&quot;d&quot;,&quot;&gt; Fix signing in with Google&quot;]],[[&quot;&quot;,&quot;&quot;]],[[&quot;&quot;,&quot;The token expires too early.&quot;]],[[&quot;&quot;,&quot;I’ve changed when it’s renewed in &quot;],[&quot;c&quot;,&quot;session.ts:48&quot;],[&quot;&quot;,&quot;.&quot;]]],&quot;ask&quot;:&quot;Shall I run the tests?&quot;,&quot;yes&quot;:[[&quot;g&quot;,&quot;✓ &quot;],[&quot;&quot;,&quot;42 tests, 42 passed. Fixed.&quot;]],&quot;no&quot;:[[&quot;&quot;,&quot;OK. The change is still untested.&quot;]]},&quot;cover&quot;:{&quot;name&quot;:&quot;Write the homepage&quot;,&quot;dir&quot;:&quot;~/blog&quot;,&quot;branch&quot;:&quot;homepage&quot;,&quot;lines&quot;:[[[&quot;d&quot;,&quot;&gt; Find a better headline for the homepage&quot;]],[[&quot;&quot;,&quot;&quot;]],[[&quot;&quot;,&quot;I tried three, and this one is the clearest:&quot;]],[[&quot;&quot;,&quot;&quot;]],[[&quot;r&quot;,&quot;- A blog about development&quot;]],[[&quot;g&quot;,&quot;+ What I learn from making apps&quot;]]],&quot;ask&quot;:&quot;Save it to homepage.md?&quot;,&quot;yes&quot;:[[&quot;g&quot;,&quot;✓ &quot;],[&quot;&quot;,&quot;Saved to homepage.md.&quot;]],&quot;no&quot;:[[&quot;&quot;,&quot;OK, I’ve left it as it was.&quot;]]},&quot;shop&quot;:{&quot;name&quot;:&quot;web-shop&quot;,&quot;dir&quot;:&quot;~/web-shop&quot;,&quot;branch&quot;:&quot;cart&quot;,&quot;lines&quot;:[[[&quot;p&quot;,&quot;web-shop&quot;],[&quot;d&quot;,&quot; ❯ &quot;],[&quot;&quot;,&quot;npm test&quot;]],[[&quot;&quot;,&quot;&quot;]],[[&quot;g&quot;,&quot;✓ &quot;],[&quot;&quot;,&quot;an empty cart costs 0&quot;]],[[&quot;g&quot;,&quot;✓ &quot;],[&quot;&quot;,&quot;adds up the prices&quot;]],[[&quot;g&quot;,&quot;✓ &quot;],[&quot;&quot;,&quot;applies the discount&quot;]],[[&quot;g&quot;,&quot;✓ &quot;],[&quot;&quot;,&quot;adds shipping&quot;]],[[&quot;g&quot;,&quot;✓ &quot;],[&quot;&quot;,&quot;rounds to two decimals&quot;]],[[&quot;&quot;,&quot;&quot;]],[[&quot;&quot;,&quot;5 tests, 5 passed&quot;]],[[&quot;&quot;,&quot;&quot;]]]},&quot;server&quot;:{&quot;name&quot;:&quot;api&quot;,&quot;dir&quot;:&quot;~/api&quot;,&quot;branch&quot;:&quot;login&quot;,&quot;lines&quot;:[[[&quot;p&quot;,&quot;api&quot;],[&quot;d&quot;,&quot; ❯ &quot;],[&quot;&quot;,&quot;npm run dev&quot;]],[[&quot;&quot;,&quot;&quot;]],[[&quot;&quot;,&quot;Server at &quot;],[&quot;c&quot;,&quot;http://localhost:3000&quot;]],[[&quot;d&quot;,&quot;GET /products  200  12 ms&quot;]],[[&quot;d&quot;,&quot;GET /cart      200   8 ms&quot;]]]}}">
+      <div class="try"><p><b>Try it</b>Go to the session that needs you and answer it</p><div class="keys"><button type="button" class="call"><span>Nobody needs you</span><kbd>⌘J</kbd></button><button type="button" class="split-key" aria-pressed="false">Split<kbd>⌘D</kbd></button></div></div>
+      <div class="win">
+        <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span></span></div>
+        <div class="cols"><div class="list"><p aria-hidden="true">Sessions</p><ul></ul></div><div class="panes"></div></div>
+      </div>
+    </div>
+    <p class="vh" id="now" role="status"></p>
+  </div>
+</header>
+<main>
+  <section class="band" id="sesiones">
+    <div class="in split">
+      <div>
+        <h2>Every session explains itself</h2>
+        <p class="lead">With ten tabs all called “zsh”, you end up checking them one by one. Here the sidebar says it all, with nothing to set up.</p>
+        <dl class="facts"><div><dt>Name and colour</dt><dd>The agent’s task or the folder, with a colour for each project. You can also give it any name you like.</dd></div><div><dt>What it’s running</dt><dd>The current program, and whether it’s working, waiting for you, or finished while you were looking elsewhere.</dd></div><div><dt>Folder and branch</dt><dd>Where it is, and on which Git branch.</dd></div><div><dt>Tokens and agents</dt><dd>How much context the conversation has used and which agents are running. It’s optional: a plugin reports it.</dd></div></dl>
+      </div>
+      <div class="tag"><img src="/termirust/img/barra.webp" width="512" height="556" loading="lazy" alt="TermiRust’s sidebar with three sessions: one where Claude Code is working with two agents, one waiting for you, and a zsh one"></div>
+    </div>
+  </section>
+  <section class="band dark" id="paneles">
+    <div class="in">
+      <div class="head"><h2>Several at once, in one window</h2><ul><li>Split the window to the right or downwards, as many times as you have room for.</li><li>Each pane is a session from the sidebar: hiding it doesn’t close it.</li><li>Switch panes with the keyboard or the mouse.</li></ul></div>
+      <div class="shot"><img src="/termirust/img/paneles.webp" width="2000" height="1200" loading="lazy" alt="TermiRust split into three panes: a file’s changes, some tests and the Git history"></div>
+    </div>
+  </section>
+  <section class="band back" id="volver">
+    <div class="in">
+      <div class="top"><h2>Quit, restart, and it’s all still there</h2><p class="lead">When you open it again, your sessions are where you left them, with their name, order, folder and text.</p></div>
+      <div class="shot"><img src="/termirust/img/volver.webp" width="2000" height="1200" loading="lazy" alt="TermiRust just opened: the sessions are back with their text and a line marking where the last time ended"></div>
+      <div class="three"><div><h3>Agents pick up the conversation</h3><p>Claude Code, Codex and OpenCode carry on where they were. Anything else that was running isn’t run again by itself.</p></div><div><h3>Nothing closes without asking</h3><p>If something is running, it asks before quitting. On a Mac you can also leave it working without a window.</p></div><div><h3>If the window fails, they don’t</h3><p>On a Mac, if TermiRust quits unexpectedly, your programs keep going and it picks them up when you’re back.</p></div></div>
+    </div>
+  </section>
+  <section class="band tinted find" id="buscar">
+    <div class="in split">
+      <div class="shot"><img src="/termirust/img/buscar.webp" width="1520" height="840" loading="lazy" alt="Searching for a word in TermiRust, with its five matches highlighted"></div>
+      <div>
+        <h2>Find what you saw a while ago</h2>
+        <div class="feat"><div><h3>Search the history</h3><p>Ignoring case and accents, starting with the most recent. <kbd>Cmd+F</kbd></p></div><div><h3>Open a file at its line</h3><p><kbd>Cmd+click</kbd> on <code>precios.py:12</code> opens it right there in your editor.</p></div><div><h3>Jump to the one that needs you</h3><p><kbd>Cmd+J</kbd> takes you to the next session that needs you or has finished.</p></div></div>
+      </div>
+    </div>
+  </section>
+  <section class="band" id="descarga">
+    <div class="in">
+      <h2>Free, and light</h2>
+      <p class="lead">No accounts, no ads, and it never goes online.</p>
+      <div class="plans"><div class="plan pro"><h3>For Mac</h3><p>Signed, and checked by Apple</p><ul><li>Starts in about 150 ms and uses about 32 MB of RAM when idle</li><li>Needs Apple silicon (M1 or later) and macOS 11 or later</li><li>To update it, download it again</li></ul><a class="get" href="https://github.com/DavidCMeier/termirust-app/releases/latest">Download for Mac</a></div><div class="plan"><h3>For Windows</h3><p>Coming soon to the Microsoft Store</p><ul><li>With <code>cmd</code>, PowerShell and Git Bash</li><li>Windows 11, or Windows 10 version 2004 or later, 64-bit</li><li>It will update itself, from the Store</li></ul><span class="soon">On its way</span></div></div>
+    </div>
+  </section>
+  <section class="band tinted">
+    <div class="in faq">
+      <div><h2>Before you download it</h2><p style="margin-top:16px">Another question? Ask on the <a href="https://github.com/DavidCMeier/termirust-app/issues">support page</a> on GitHub.</p></div>
+      <div><details><summary>Do I need Claude Code or Codex?</summary><p>No. It’s a full terminal and works with whatever you use. If you work with agents, it also tells you what each one is doing.</p></details><details><summary>How do I see tokens and agents?</summary><p>With a free plugin for Claude Code or Codex. <a href="https://github.com/DavidCMeier/termirust-app#tokens-y-agentes-en-la-barra">How to install it</a> (in Spanish).</p></details><details><summary>Is the app in English?</summary><p>Not yet. For now it’s only in Spanish.</p></details><details><summary>Does it work on an Intel Mac?</summary><p>No, it needs Apple silicon.</p></details><details><summary>What happens to my data?</summary><p>It stays on your computer. So that your sessions can come back, their text is saved when you quit, in files only your user can read, and you can turn that off. The details are on the <a href="https://github.com/DavidCMeier/termirust-app#privacidad">privacy page</a> (in Spanish).</p></details><details><summary>Is it open source?</summary><p>The code isn’t public. The app and the plugins can be used under the MIT or Apache 2.0 licence.</p></details></div>
+    </div>
+  </section>
+  <section class="band end"><div class="in"><img src="/termirust/img/icon.png" alt="" width="96" height="96"><h2>How many things have you got half done?</h2><a class="get" href="https://github.com/DavidCMeier/termirust-app/releases/latest">Download for Mac</a></div></section>
+</main>
+<footer><div class="in"><span>© 2026 David Calvo Meier · <a href="/en/">davidcalvomeier.dev</a></span><a href="https://github.com/DavidCMeier/termirust-app/issues">Support</a><a href="https://github.com/DavidCMeier/termirust-app#privacidad">Privacy</a></div></footer>
+<script src="/termirust/demo.js"></script>
+</body>
+</html>
