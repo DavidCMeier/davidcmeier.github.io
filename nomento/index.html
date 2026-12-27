@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nomento · Bloc de notas que no te pide guardar</title>
+  <meta name="description" content="Escribe y cierra: al volver, todo sigue ahí. Un bloc de notas rápido, con pestañas y sin conexión a internet. Gratis para Mac.">
+  <link rel="canonical" href="https://davidcalvomeier.dev/nomento/">
+  <link rel="alternate" hreflang="es" href="https://davidcalvomeier.dev/nomento/">
+  <link rel="alternate" hreflang="en" href="https://davidcalvomeier.dev/nomento/en/">
+  <link rel="alternate" hreflang="x-default" href="https://davidcalvomeier.dev/nomento/en/">
+  <meta name="theme-color" content="#14213d">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Nomento · Bloc de notas que no te pide guardar">
+  <meta property="og:description" content="Escribe y cierra: al volver, todo sigue ahí. Un bloc de notas rápido, con pestañas y sin conexión a internet. Gratis para Mac.">
+  <meta property="og:url" content="https://davidcalvomeier.dev/nomento/">
+  <meta property="og:image" content="https://davidcalvomeier.dev/nomento/img/og-es.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/nomento/img/icon.png">
+  <link rel="apple-touch-icon" href="/nomento/img/apple-touch-icon.png">
+  <link rel="stylesheet" href="/nomento/landing.css">
+  <noscript><style>.stage { display: none; } .hero .in { grid-template-columns: 1fr; }</style></noscript>
+</head>
+<body>
+<div class="spine">
+  <nav class="in">
+    <a class="brand" href="/nomento/"><img src="/nomento/img/icon.png" alt="" width="36" height="36">Nomento <small>Bloc de notas</small></a>
+    <a class="opt" href="#notas">Cómo funciona</a><a class="opt" href="#archivos">Tus archivos</a><a class="opt" href="#descarga">Descarga</a><a class="opt" href="https://github.com/DavidCMeier/nomento-app/issues">Soporte</a>
+    <a href="/nomento/en/" hreflang="en" lang="en">English</a>
+  </nav>
+</div>
+<header class="band hero">
+  <div class="in">
+    <div class="say">
+      <h1>Escribe y cierra. Todo sigue <span class="caret">ahí</span></h1>
+      <p class="lead">Nomento es un bloc de notas que se guarda solo. Ni al cerrar te pregunta nada: la próxima vez que lo abras, cada nota estará donde la dejaste.</p>
+      <div class="gets"><a class="get" href="https://github.com/DavidCMeier/nomento-app/releases/latest/download/Nomento-mac-es.dmg">Descargar para Mac</a></div>
+      <p class="note">Gratis. Para macOS 12 o posterior. La versión para Windows está en camino.</p>
+    </div>
+    <div class="stage" role="group" aria-label="Demostración: escribe una nota, cierra sin guardar y vuelve a abrir" data-t="{&quot;untitled&quot;:&quot;Sin título&quot;,&quot;saving&quot;:&quot;Guardando…&quot;,&quot;saved&quot;:&quot;Guardado&quot;,&quot;closed&quot;:&quot;Nomento está cerrado&quot;,&quot;back&quot;:&quot;Todo sigue ahí, y no has guardado nada&quot;,&quot;first&quot;:&quot;Lista de la compra\n\npan de centeno\ncafé molido\ntomates&quot;,&quot;demo&quot;:&quot;Llamar a Lucía\n\nque el sábado al final sí\ny que traiga la guitarra&quot;}">
+      <div class="try"><p><b>Pruébalo aquí mismo</b><span class="hint">Escribe algo y cierra sin guardar</span></p><button type="button" class="quit">Cerrar sin guardar</button></div>
+      <div class="desk">
+        <div class="win">
+          <div class="bar" aria-hidden="true"><i></i>Nomento</div>
+          <div class="tabs"><ul></ul><button type="button" class="new" aria-label="Nota nueva">+</button></div>
+          <textarea aria-label="Tu nota" spellcheck="false" autocomplete="off" autocapitalize="sentences"></textarea>
+          <p class="state" aria-hidden="true">Guardado</p>
+        </div>
+        <div class="gone" hidden><img src="/nomento/img/icon.png" alt="" width="76" height="76"><p>Nomento está cerrado. No te ha preguntado nada.</p><button type="button">Volver a abrir</button></div>
+      </div>
+    </div>
+    <p class="vh" id="now" role="status"></p>
+  </div>
+</header>
+<main>
+  <section class="band kinds" id="notas">
+    <div class="in split">
+      <div>
+        <h2>No hace falta ponerle nombre</h2>
+        <p class="lead">Abres, escribes y ya está guardado. Si más tarde esa nota merece quedarse, la guardas con nombre y pasa a ser un archivo como cualquier otro.</p>
+        <dl class="facts"><div><dt>Mientras es un borrador</dt><dd>La pestaña se llama como la primera línea de la nota. Puedes cambiarle el nombre a la pestaña y sigue siendo un borrador.</dd></div>
+        <div><dt>Cuando la guardas con nombre</dt><dd><kbd data-win="Ctrl+S">Cmd+S</kbd> la convierte en un <code>.txt</code> o un <code>.md</code> dentro de Documentos, en la carpeta Nomento. Se sigue guardando sola.</dd></div>
+        <div><dt>Cuando la cierras</dt><dd>No se borra: la tienes en la lista de notas, y <kbd data-win="Ctrl+Mayús+T">Cmd+Mayús+T</kbd> la vuelve a abrir.</dd></div>
+        <div><dt>Cuando eliminas un borrador</dt><dd>Va a la papelera durante 30 días. Y si ha sido sin querer, lo deshaces al momento. Las notas guardadas con nombre se borran como cualquier otro archivo, fuera de Nomento.</dd></div></dl>
+      </div>
+      <div class="shot"><img src="/nomento/img/notas-es.webp" width="1600" height="1120" loading="lazy" alt="Nomento con cuatro pestañas y la lista de notas: borradores, notas guardadas y papelera"></div>
+    </div>
+  </section>
+  <section class="band dark" id="buscar">
+    <div class="in">
+      <div class="head"><h2>La encuentras por lo que decía</h2><ul><li><kbd data-win="Ctrl+P">Cmd+P</kbd> busca en los títulos y en el texto de todas tus notas.</li>
+        <li>Si escribes «cafe», encuentra «café»: no distingue tildes ni mayúsculas.</li>
+        <li>Con mil notas, la respuesta llega en menos de una décima de segundo.</li></ul></div>
+      <div class="shot"><img src="/nomento/img/buscar-es.webp" width="2000" height="1082" loading="lazy" alt="Búsqueda de «cafe» en Nomento: cuatro notas con la palabra café resaltada"></div>
+    </div>
+  </section>
+  <section class="band files" id="archivos">
+    <div class="in">
+      <div class="top"><h2>Tus archivos se quedan como estaban</h2><p class="lead">También abre los archivos de texto que ya tienes. En esos no escribe nada hasta que pulsas <kbd data-win="Ctrl+S">Cmd+S</kbd>.</p></div>
+      <div class="shot"><img src="/nomento/img/archivo-es.webp" width="2000" height="802" loading="lazy" alt="Aviso de Nomento: «horarios.txt» ha cambiado fuera de Nomento y tú también lo has cambiado. Botones: Recargar, Conservar lo mío y Guardar copia"></div>
+      <div class="three"><div><h3>Una tecla sin querer no los cambia</h3><p>Si cierras con cambios sin guardar, el archivo sigue igual y tus cambios te esperan en Nomento.</p></div>
+        <div><h3>Mismo formato</h3><p>Conserva la codificación y los saltos de línea. Si lo guardas sin tocar nada, queda idéntico.</p></div>
+        <div><h3>Si otro programa lo cambia, decides tú</h3><p>Si tú también lo has cambiado, puedes recargarlo, conservar lo tuyo o guardar una copia.</p></div></div>
+    </div>
+  </section>
+  <section class="band tinted quick" id="atajo">
+    <div class="in split">
+      <p class="keys"><kbd>Ctrl</kbd><kbd>Mayús</kbd><kbd class="wide">Espacio</kbd></p>
+      <div>
+        <h2>Una nota nueva, estés donde estés</h2>
+        <div class="feat"><div><h3>Desde cualquier programa</h3><p>Con Nomento en marcha, el atajo lo trae al frente con una nota en blanco. Puedes elegir otras teclas.</p></div>
+        <div><h3>Sin ventana, si quieres</h3><p>Puede seguir en marcha al cerrar la ventana, con un icono <span data-win="junto al reloj">en la barra de menús</span>. Viene desactivado.</p></div>
+        <div><h3>Listo al encender el equipo</h3><p>Puede abrirse solo al iniciar sesión. También viene desactivado.</p></div></div>
+      </div>
+    </div>
+  </section>
+  <section class="band" id="descarga">
+    <div class="in">
+      <h2>Gratis y rápido</h2>
+      <p class="lead">Sin cuentas, sin anuncios y sin conectarse a internet.</p>
+      <div class="plans"><div class="plan pad"><h3>Para Mac</h3><p>Firmado y revisado por Apple</p><ul><li>En un Mac reciente se abre en unas dos décimas de segundo, también con 20 pestañas</li><li>Para Apple Silicon e Intel, con macOS 12 o posterior</li><li>Para actualizarlo, se vuelve a descargar</li></ul><a class="get" href="https://github.com/DavidCMeier/nomento-app/releases/latest/download/Nomento-mac-es.dmg">Descargar para Mac</a></div>
+        <div class="plan"><h3>Para Windows</h3><p>Ya funciona; solo falta firmarlo</p><ul><li>Las mismas pestañas, búsqueda y atajos</li><li>En las pruebas se abre en menos de medio segundo con 20 pestañas</li><li>Para Windows de 64 bits</li></ul><span class="soon">En camino</span></div></div>
+    </div>
+  </section>
+  <section class="band tinted">
+    <div class="in faq">
+      <div><h2>Antes de descargarlo</h2><p>¿Otra duda? Pregunta en la <a href="https://github.com/DavidCMeier/nomento-app/issues">página de soporte</a>, en GitHub.</p></div>
+      <div><details><summary>¿Y si se apaga el equipo de golpe?</summary><p>Nomento guarda unas décimas después de que dejes de teclear, y cada dos segundos si no paras. Como mucho perderías lo último que estabas escribiendo.</p></details>
+        <details><summary>¿Dónde están mis notas?</summary><p>En tu equipo y en archivos de texto normales. Las que has guardado con nombre, en la carpeta Nomento de Documentos, o en la que elijas. Los borradores, en la carpeta de datos de la aplicación. La <a href="/nomento/privacy/">página de privacidad</a> dice cuál es.</p></details>
+        <details><summary>¿Se sincronizan entre equipos?</summary><p>Nomento no sincroniza nada. Si pones la carpeta de notas en iCloud Drive, OneDrive o Dropbox, ese servicio sincronizará las que has guardado con nombre. En el otro equipo no salen solas en la lista: ábrelas con <kbd data-win="Ctrl+O">Cmd+O</kbd> y guárdalas con <kbd data-win="Ctrl+S">Cmd+S</kbd>, como cualquier archivo. Los borradores se quedan en cada equipo.</p></details>
+        <details><summary>¿Tiene negritas, imágenes o vista previa de Markdown?</summary><p>No. Es texto sin formato, a propósito. Un <code>.md</code> se abre y se edita, pero se ve tal y como está escrito.</p></details>
+        <details><summary>¿En qué idiomas está?</summary><p>En español y en inglés. Usa el del sistema, y puedes cambiarlo en los ajustes.</p></details>
+        <details><summary>¿Es de código abierto?</summary><p>El código no es público. La aplicación es gratuita.</p></details></div>
+    </div>
+  </section>
+  <section class="band end"><div class="in"><img src="/nomento/img/icon.png" alt="" width="96" height="96"><h2>¿Qué ibas a apuntar?</h2><div class="gets"><a class="get" href="https://github.com/DavidCMeier/nomento-app/releases/latest/download/Nomento-mac-es.dmg">Descargar para Mac</a></div></div></section>
+</main>
+<footer><div class="in"><span>© 2026 David Calvo Meier · <a href="/">davidcalvomeier.dev</a></span><a href="https://github.com/DavidCMeier/nomento-app/issues">Soporte</a><a href="/nomento/privacy/">Privacidad</a></div></footer>
+<script src="/nomento/demo.js"></script>
+</body>
+</html>

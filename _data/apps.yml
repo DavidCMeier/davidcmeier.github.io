@@ -93,6 +93,24 @@ main:
       platforms: Mac · Windows, soon
       page: /termirust/en/
 
+  - id: nomento
+    track: A5
+    name: Nomento
+    tagline: Escribe y cierra. Todo sigue ahí
+    summary: Un bloc de notas que se guarda solo y no te pregunta nada al cerrar. Tiene pestañas, busca en todas tus notas y también abre tus archivos de texto, sin cambiarlos hasta que tú los guardas.
+    platforms: Mac · Windows, pronto
+    year: 2026
+    status: live
+    accent: "#2b4170"
+    icon: /nomento/img/icon.png
+    page: /nomento/
+    download: https://github.com/DavidCMeier/nomento-app/releases/latest
+    en:
+      tagline: Type, then close it. It’s all still there
+      summary: A notepad that saves itself and doesn’t ask you anything when you close it. It has tabs, searches all your notes and opens your text files too, without changing them until you save.
+      platforms: Mac · Windows, soon
+      page: /nomento/en/
+
 # Pistas extra: proyectos anteriores, más pequeños.
 bonus:
   - name: Pink Film
