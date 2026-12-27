@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nomento · The notepad that never asks you to save</title>
+  <meta name="description" content="Type, then close it: when you’re back, it’s all still there. A fast notepad with tabs that never goes online. Free for Mac.">
+  <link rel="canonical" href="https://davidcalvomeier.dev/nomento/en/">
+  <link rel="alternate" hreflang="es" href="https://davidcalvomeier.dev/nomento/">
+  <link rel="alternate" hreflang="en" href="https://davidcalvomeier.dev/nomento/en/">
+  <link rel="alternate" hreflang="x-default" href="https://davidcalvomeier.dev/nomento/en/">
+  <meta name="theme-color" content="#14213d">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Nomento · The notepad that never asks you to save">
+  <meta property="og:description" content="Type, then close it: when you’re back, it’s all still there. A fast notepad with tabs that never goes online. Free for Mac.">
+  <meta property="og:url" content="https://davidcalvomeier.dev/nomento/en/">
+  <meta property="og:image" content="https://davidcalvomeier.dev/nomento/img/og-en.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/nomento/img/icon.png">
+  <link rel="apple-touch-icon" href="/nomento/img/apple-touch-icon.png">
+  <link rel="stylesheet" href="/nomento/landing.css">
+  <noscript><style>.stage { display: none; } .hero .in { grid-template-columns: 1fr; }</style></noscript>
+</head>
+<body>
+<div class="spine">
+  <nav class="in">
+    <a class="brand" href="/nomento/en/"><img src="/nomento/img/icon.png" alt="" width="36" height="36">Nomento <small>Notepad</small></a>
+    <a class="opt" href="#notas">How it works</a><a class="opt" href="#archivos">Your files</a><a class="opt" href="#descarga">Download</a><a class="opt" href="https://github.com/DavidCMeier/nomento-app/issues">Support</a>
+    <a href="/nomento/" hreflang="es" lang="es">Español</a>
+  </nav>
+</div>
+<header class="band hero">
+  <div class="in">
+    <div class="say">
+      <h1>Type, then close it. It’s all still <span class="caret">there</span></h1>
+      <p class="lead">Nomento is a notepad that saves itself. It doesn’t ask you anything, not even when you close it: next time you open it, every note is where you left it.</p>
+      <div class="gets"><a class="get" href="https://github.com/DavidCMeier/nomento-app/releases/latest/download/Nomento-mac-en.dmg">Download for Mac</a></div>
+      <p class="note">Free. For macOS 12 or later. The Windows version is on its way.</p>
+    </div>
+    <div class="stage" role="group" aria-label="Demo: type a note, close without saving and open it again" data-t="{&quot;untitled&quot;:&quot;Untitled&quot;,&quot;saving&quot;:&quot;Saving…&quot;,&quot;saved&quot;:&quot;Saved&quot;,&quot;closed&quot;:&quot;Nomento is closed&quot;,&quot;back&quot;:&quot;It’s all still there, and you never saved it&quot;,&quot;first&quot;:&quot;Shopping list\n\nrye bread\nground coffee\ntomatoes&quot;,&quot;demo&quot;:&quot;Call Lucy\n\nSaturday is on after all\nask her to bring the guitar&quot;}">
+      <div class="try"><p><b>Try it right here</b><span class="hint">Type something and close without saving</span></p><button type="button" class="quit">Close without saving</button></div>
+      <div class="desk">
+        <div class="win">
+          <div class="bar" aria-hidden="true"><i></i>Nomento</div>
+          <div class="tabs"><ul></ul><button type="button" class="new" aria-label="New note">+</button></div>
+          <textarea aria-label="Your note" spellcheck="false" autocomplete="off" autocapitalize="sentences"></textarea>
+          <p class="state" aria-hidden="true">Saved</p>
+        </div>
+        <div class="gone" hidden><img src="/nomento/img/icon.png" alt="" width="76" height="76"><p>Nomento is closed. It didn’t ask you anything.</p><button type="button">Open it again</button></div>
+      </div>
+    </div>
+    <p class="vh" id="now" role="status"></p>
+  </div>
+</header>
+<main>
+  <section class="band kinds" id="notas">
+    <div class="in split">
+      <div>
+        <h2>No need to name it</h2>
+        <p class="lead">Open it, type, and it’s saved. If a note turns out to be worth keeping, save it with a name and it becomes a file like any other.</p>
+        <dl class="facts"><div><dt>While it’s a draft</dt><dd>The tab takes its name from the note’s first line. You can rename the tab and it’s still a draft.</dd></div>
+        <div><dt>When you save it with a name</dt><dd><kbd data-win="Ctrl+S">Cmd+S</kbd> turns it into a <code>.txt</code> or <code>.md</code> file in the Nomento folder, inside Documents. It keeps saving itself.</dd></div>
+        <div><dt>When you close it</dt><dd>It isn’t deleted: it’s in the list of notes, and <kbd data-win="Ctrl+Shift+T">Cmd+Shift+T</kbd> opens it again.</dd></div>
+        <div><dt>When you delete a draft</dt><dd>It stays in the trash for 30 days. And if that was a slip, you can undo it straight away. Notes saved with a name are deleted like any other file, outside Nomento.</dd></div></dl>
+      </div>
+      <div class="shot"><img src="/nomento/img/notas-en.webp" width="1600" height="1120" loading="lazy" alt="Nomento with four tabs and the list of notes: drafts, saved notes and trash"></div>
+    </div>
+  </section>
+  <section class="band dark" id="buscar">
+    <div class="in">
+      <div class="head"><h2>Find a note by what it says</h2><ul><li><kbd data-win="Ctrl+P">Cmd+P</kbd> searches the titles and the text of all your notes.</li>
+        <li>Type “cafe” and it finds “café”: accents and capitals make no difference.</li>
+        <li>With a thousand notes, results appear in under a tenth of a second.</li></ul></div>
+      <div class="shot"><img src="/nomento/img/buscar-en.webp" width="2000" height="1082" loading="lazy" alt="Searching for “cafe” in Nomento: three notes with the word café highlighted"></div>
+    </div>
+  </section>
+  <section class="band files" id="archivos">
+    <div class="in">
+      <div class="top"><h2>Your files stay as they were</h2><p class="lead">It opens the text files you already have, too. It writes nothing to those until you press <kbd data-win="Ctrl+S">Cmd+S</kbd>.</p></div>
+      <div class="shot"><img src="/nomento/img/archivo-en.webp" width="2000" height="802" loading="lazy" alt="A notice in Nomento: “schedule.txt” changed outside Nomento, and you changed it too. Buttons: Reload, Keep mine and Save a copy"></div>
+      <div class="three"><div><h3>A stray key won’t change them</h3><p>Close with unsaved changes and the file stays the same, while your changes wait for you in Nomento.</p></div>
+        <div><h3>Same format</h3><p>It keeps the encoding and the line endings. Save a file without touching it and it comes out identical.</p></div>
+        <div><h3>If another program changes it, you decide</h3><p>If you’ve changed it too, you can reload it, keep your version or save a copy.</p></div></div>
+    </div>
+  </section>
+  <section class="band tinted quick" id="atajo">
+    <div class="in split">
+      <p class="keys"><kbd>Ctrl</kbd><kbd>Shift</kbd><kbd class="wide">Space</kbd></p>
+      <div>
+        <h2>A new note, wherever you are</h2>
+        <div class="feat"><div><h3>From any program</h3><p>While Nomento is running, the shortcut brings it to the front with a blank note. You can choose other keys.</p></div>
+        <div><h3>Without a window, if you like</h3><p>It can keep running after you close the window, with an icon <span data-win="next to the clock">in the menu bar</span>. This is off by default.</p></div>
+        <div><h3>Ready when you log in</h3><p>It can open by itself at login. This is off by default too.</p></div></div>
+      </div>
+    </div>
+  </section>
+  <section class="band" id="descarga">
+    <div class="in">
+      <h2>Free and fast</h2>
+      <p class="lead">No accounts, no ads, and it never goes online.</p>
+      <div class="plans"><div class="plan pad"><h3>For Mac</h3><p>Signed, and checked by Apple</p><ul><li>On a recent Mac it opens in about two tenths of a second, even with 20 tabs</li><li>For Apple silicon and Intel, with macOS 12 or later</li><li>To update it, download it again</li></ul><a class="get" href="https://github.com/DavidCMeier/nomento-app/releases/latest/download/Nomento-mac-en.dmg">Download for Mac</a></div>
+        <div class="plan"><h3>For Windows</h3><p>It works; it just needs signing</p><ul><li>The same tabs, search and shortcuts</li><li>In tests it opens in under half a second with 20 tabs</li><li>For 64-bit Windows</li></ul><span class="soon">On its way</span></div></div>
+    </div>
+  </section>
+  <section class="band tinted">
+    <div class="in faq">
+      <div><h2>Before you download it</h2><p>Another question? Ask on the <a href="https://github.com/DavidCMeier/nomento-app/issues">support page</a>, on GitHub.</p></div>
+      <div><details><summary>What if the computer suddenly turns off?</summary><p>Nomento saves a fraction of a second after you stop typing, and every two seconds if you don’t stop. At most you’d lose the last thing you were typing.</p></details>
+        <details><summary>Where are my notes?</summary><p>On your computer, in ordinary text files. The ones you’ve saved with a name are in the Nomento folder inside Documents, or wherever you choose. Drafts are in the app’s data folder. The <a href="/nomento/en/privacy/">privacy page</a> says which one.</p></details>
+        <details><summary>Does it sync between computers?</summary><p>Nomento doesn’t sync anything. If you put your notes folder in iCloud Drive, OneDrive or Dropbox, that service will sync the notes you’ve saved with a name. On the other computer they don’t appear in the list by themselves: open them with <kbd data-win="Ctrl+O">Cmd+O</kbd> and save them with <kbd data-win="Ctrl+S">Cmd+S</kbd>, like any other file. Drafts stay on each computer.</p></details>
+        <details><summary>Does it do bold, pictures or Markdown preview?</summary><p>No. It’s plain text, on purpose. You can open and edit a <code>.md</code> file, but you see it exactly as it’s written.</p></details>
+        <details><summary>Which languages does it speak?</summary><p>English and Spanish. It follows your system, and you can change it in the settings.</p></details>
+        <details><summary>Is it open source?</summary><p>The code isn’t public. The app is free.</p></details></div>
+    </div>
+  </section>
+  <section class="band end"><div class="in"><img src="/nomento/img/icon.png" alt="" width="96" height="96"><h2>What were you about to jot down?</h2><div class="gets"><a class="get" href="https://github.com/DavidCMeier/nomento-app/releases/latest/download/Nomento-mac-en.dmg">Download for Mac</a></div></div></section>
+</main>
+<footer><div class="in"><span>© 2026 David Calvo Meier · <a href="/en/">davidcalvomeier.dev</a></span><a href="https://github.com/DavidCMeier/nomento-app/issues">Support</a><a href="/nomento/en/privacy/">Privacy</a></div></footer>
+<script src="/nomento/demo.js"></script>
+</body>
+</html>
